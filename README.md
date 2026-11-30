@@ -1,3 +1,5 @@
+
+
 # Real Estate Listing Platform with Map Search (PlotPin)
 
 An MCA Final-Year Academic Project implementing a full-stack, multi-role real estate listing and discovery platform with interactive map search, role-based access control, server-side authorization, and moderation workflows.
@@ -185,3 +187,4 @@ _Default development credentials:_
   "timestamp": "2026-10-28T15:20:00.000Z"
 }
 ```
+# web-application
