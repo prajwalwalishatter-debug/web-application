@@ -1,0 +1,313 @@
+// Prisma Schema for EstatePulse (Real Estate Listing Platform with Map Search)
+// Compatible with Prisma 6.x and PostgreSQL 16
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ==========================================
+// ENUMS
+// ==========================================
+
+enum Role {
+  SEEKER
+  OWNER
+  ADMIN
+}
+
+enum PropertyType {
+  APARTMENT
+  HOUSE
+  VILLA
+  PLOT
+  COMMERCIAL
+}
+
+enum ListingType {
+  SALE
+  RENT
+}
+
+enum ContactRole {
+  OWNER
+  AGENT
+}
+
+enum ListingStatus {
+  DRAFT
+  PENDING
+  APPROVED
+  REJECTED
+  SOLD_OR_RENTED
+}
+
+enum AvailabilityStatus {
+  AVAILABLE
+  BOOKED
+  SOLD_OR_RENTED
+}
+
+enum BookingType {
+  SALE_TOKEN
+  RENT_RESERVATION
+}
+
+enum BookingStatus {
+  PENDING_OWNER
+  CONFIRMED
+  REJECTED
+  CANCELLED
+  COMPLETED
+}
+
+enum PaymentStatus {
+  MOCK_PAID
+  REFUNDED
+  PENDING
+}
+
+enum EnquiryStatus {
+  NEW
+  READ
+  REPLIED
+}
+
+// ==========================================
+// MODELS
+// ==========================================
+
+model User {
+  id           String    @id @default(cuid())
+  name         String
+  email        String    @unique
+  passwordHash String
+  role         Role      @default(SEEKER)
+  isBlocked    Boolean   @default(false)
+  phone        String?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  // Relations
+  listings         Listing[]
+  favorites        Favorite[]
+  sentEnquiries    Enquiry[]   @relation("SeekerEnquiries")
+  receivedEnquiries Enquiry[]  @relation("OwnerEnquiries")
+  bookingsAsSeeker Booking[]   @relation("SeekerBookings")
+  bookingsAsOwner  Booking[]   @relation("OwnerBookings")
+  auditLogs        AuditLog[]
+  refreshSessions  RefreshSession[]
+
+  @@index([role])
+  @@index([isBlocked])
+  @@index([role, isBlocked])
+  @@map("users")
+}
+
+model Listing {
+  id              String        @id @default(cuid())
+  propertyCode    String        @unique // Deterministic unique code e.g. PRP-000123
+  title           String
+  propertyType    PropertyType
+  listingType     ListingType
+  price           Decimal       @db.Decimal(14, 2) // INR, up to 999,999,999,999.99
+  bedrooms        Int           @default(0)
+  bathrooms       Int?          // Nullable for PLOT and COMMERCIAL
+  builtUpAreaSqft Decimal       @db.Decimal(10, 2)
+  description     String        @db.Text
+  address         String
+  locality        String
+  city            String
+  state           String
+  pinCode         String
+  latitude        Decimal       @db.Decimal(9, 6)
+  longitude       Decimal       @db.Decimal(9, 6)
+  contactName     String
+  contactPhone    String
+  contactEmail    String
+  contactRole     ContactRole   @default(OWNER)
+  status          ListingStatus @default(DRAFT)
+  availabilityStatus AvailabilityStatus @default(AVAILABLE)
+  bookedAt        DateTime?
+  bookingAmount   Decimal?      @db.Decimal(14, 2)
+  rejectionReason String?       @db.Text
+  ownerId         String
+  viewCount       Int           @default(0)
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+
+  // Relations
+  owner     User             @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  images    ListingImage[]
+  amenities ListingAmenity[]
+  favorites Favorite[]
+  enquiries Enquiry[]
+  bookings  Booking[]
+
+  // Indexes supporting spatial search, filtering, sorting, and dashboard queries
+  @@index([latitude, longitude])
+  @@index([price])
+  @@index([city])
+  @@index([locality])
+  @@index([pinCode])
+  @@index([propertyType])
+  @@index([listingType])
+  @@index([status])
+  @@index([availabilityStatus])
+  @@index([availabilityStatus, status])
+  @@index([ownerId])
+  @@index([createdAt])
+  @@index([ownerId, status])
+  @@index([city, status])
+  @@index([state])
+  @@index([state, city])
+  @@index([state, status])
+  @@map("listings")
+}
+
+model ListingImage {
+  id        String   @id @default(cuid())
+  listingId String
+  imageUrl  String
+  altText   String?
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+
+  // Relations
+  listing Listing @relation(fields: [listingId], references: [id], onDelete: Cascade)
+
+  @@index([listingId, sortOrder])
+  @@map("listing_images")
+}
+
+model Amenity {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  createdAt DateTime @default(now())
+
+  // Relations
+  listings ListingAmenity[]
+
+  @@map("amenities")
+}
+
+model ListingAmenity {
+  listingId String
+  amenityId String
+
+  // Relations
+  listing Listing @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  amenity Amenity @relation(fields: [amenityId], references: [id], onDelete: Cascade)
+
+  @@id([listingId, amenityId])
+  @@index([amenityId])
+  @@map("listing_amenities")
+}
+
+model Favorite {
+  id        String   @id @default(cuid())
+  userId    String
+  listingId String
+  createdAt DateTime @default(now())
+
+  // Relations
+  user    User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  listing Listing @relation(fields: [listingId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, listingId])
+  @@index([userId])
+  @@index([listingId])
+  @@map("favorites")
+}
+
+model Enquiry {
+  id        String        @id @default(cuid())
+  listingId String
+  seekerId  String
+  ownerId   String
+  message   String        @db.Text
+  phone     String?
+  status    EnquiryStatus @default(NEW)
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+
+  // Relations
+  listing Listing @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  seeker  User    @relation("SeekerEnquiries", fields: [seekerId], references: [id], onDelete: Cascade)
+  owner   User    @relation("OwnerEnquiries", fields: [ownerId], references: [id], onDelete: Cascade)
+
+  @@index([seekerId])
+  @@index([ownerId])
+  @@index([listingId])
+  @@index([status])
+  @@index([createdAt])
+  @@index([ownerId, status])
+  @@map("enquiries")
+}
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  actorId    String?
+  action     String
+  entityType String
+  entityId   String
+  metadata   Json?
+  createdAt  DateTime @default(now())
+
+  // Relations - preserve historical audit trails without cascading delete
+  actor User? @relation(fields: [actorId], references: [id], onDelete: SetNull)
+
+  @@index([actorId])
+  @@index([createdAt])
+  @@index([entityType, entityId])
+  @@map("audit_logs")
+}
+
+
+model RefreshSession {
+  id                  String   @id @default(cuid())
+  tokenHash           String   @unique
+  userId              String
+  user                User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt           DateTime
+  createdAt           DateTime @default(now())
+  isRevoked           Boolean  @default(false)
+  replacedByTokenHash String?
+
+  @@index([userId])
+  @@index([tokenHash])
+  @@map("refresh_sessions")
+}
+
+model Booking {
+  id            String        @id @default(cuid())
+  bookingCode   String        @unique // Deterministic unique code e.g. BKG-2026-000001
+  listingId     String
+  seekerId      String
+  ownerId       String
+  bookingType   BookingType
+  amount        Decimal       @db.Decimal(14, 2)
+  moveInDate    DateTime?
+  leaseMonths   Int?
+  status        BookingStatus @default(PENDING_OWNER)
+  cancelReason  String?       @db.Text
+  paymentStatus PaymentStatus @default(MOCK_PAID)
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+
+  // Relations
+  listing Listing @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  seeker  User    @relation("SeekerBookings", fields: [seekerId], references: [id], onDelete: Cascade)
+  owner   User    @relation("OwnerBookings", fields: [ownerId], references: [id], onDelete: Cascade)
+
+  @@index([listingId])
+  @@index([seekerId])
+  @@index([ownerId])
+  @@index([status])
+  @@index([createdAt])
+  @@map("bookings")
+}

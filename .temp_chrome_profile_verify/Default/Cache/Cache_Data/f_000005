@@ -1,0 +1,409 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/App.tsx");import __vite__cjsImport0_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=c57fdf38"; const jsxDEV = __vite__cjsImport0_react_jsxDevRuntime["jsxDEV"];
+import * as RefreshRuntime from "/@react-refresh";
+const inWebWorker = typeof WorkerGlobalScope !== "undefined" && self instanceof WorkerGlobalScope;
+let prevRefreshReg;
+let prevRefreshSig;
+if (import.meta.hot && !inWebWorker) {
+  if (!window.$RefreshReg$) {
+    throw new Error(
+      "@vitejs/plugin-react can't detect preamble. Something is wrong."
+    );
+  }
+  prevRefreshReg = window.$RefreshReg$;
+  prevRefreshSig = window.$RefreshSig$;
+  window.$RefreshReg$ = RefreshRuntime.getRefreshReg("C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx");
+  window.$RefreshSig$ = RefreshRuntime.createSignatureFunctionForTransform;
+}
+import { BrowserRouter, Routes, Route, Link } from "/node_modules/.vite/deps/react-router-dom.js?v=c57fdf38";
+import { QueryClient, QueryClientProvider } from "/node_modules/.vite/deps/@tanstack_react-query.js?v=c57fdf38";
+import { AuthProvider } from "/src/context/AuthContext.tsx";
+import { Navbar } from "/src/components/Navbar.tsx?t=1793298841059";
+import { Footer } from "/src/components/Footer.tsx?t=1793298290168";
+import { HomePage } from "/src/pages/HomePage.tsx?t=1793298411098";
+import { SearchPage } from "/src/pages/SearchPage.tsx?t=1793298104901";
+import { PropertyDetailPage } from "/src/pages/PropertyDetailPage.tsx";
+import { LoginPage } from "/src/pages/LoginPage.tsx";
+import { RegisterPage } from "/src/pages/RegisterPage.tsx";
+import { UnauthorizedPage } from "/src/pages/UnauthorizedPage.tsx";
+import { AboutPage } from "/src/pages/AboutPage.tsx?t=1793298451552";
+import { ListPropertyPage } from "/src/pages/ListPropertyPage.tsx?t=1793297953090";
+import { MyListingsPage } from "/src/pages/MyListingsPage.tsx";
+import { AdminDashboardPage } from "/src/pages/AdminDashboardPage.tsx";
+import { AdminSystemPage } from "/src/pages/AdminSystemPage.tsx";
+import { MyEnquiriesPage } from "/src/pages/MyEnquiriesPage.tsx";
+import { ProtectedRoute } from "/src/components/ProtectedRoute.tsx";
+const queryClient = new QueryClient({
+  defaultOptions: {
+    queries: {
+      refetchOnWindowFocus: false,
+      staleTime: 1e3 * 10
+      // 10 seconds
+    }
+  }
+});
+export const App = () => {
+  return /* @__PURE__ */ jsxDEV(QueryClientProvider, { client: queryClient, children: /* @__PURE__ */ jsxDEV(AuthProvider, { children: /* @__PURE__ */ jsxDEV(BrowserRouter, { children: /* @__PURE__ */ jsxDEV("div", { className: "flex flex-col min-h-screen", children: [
+    /* @__PURE__ */ jsxDEV(Navbar, {}, void 0, false, {
+      fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+      lineNumber: 55,
+      columnNumber: 13
+    }, this),
+    /* @__PURE__ */ jsxDEV("main", { className: "flex-1 flex flex-col", children: /* @__PURE__ */ jsxDEV(Routes, { children: [
+      /* @__PURE__ */ jsxDEV(Route, { path: "/", element: /* @__PURE__ */ jsxDEV(HomePage, {}, void 0, false, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+        lineNumber: 59,
+        columnNumber: 42
+      }, this) }, void 0, false, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+        lineNumber: 59,
+        columnNumber: 17
+      }, this),
+      /* @__PURE__ */ jsxDEV(Route, { path: "/search", element: /* @__PURE__ */ jsxDEV(SearchPage, {}, void 0, false, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+        lineNumber: 60,
+        columnNumber: 48
+      }, this) }, void 0, false, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+        lineNumber: 60,
+        columnNumber: 17
+      }, this),
+      /* @__PURE__ */ jsxDEV(Route, { path: "/property/:id", element: /* @__PURE__ */ jsxDEV(PropertyDetailPage, {}, void 0, false, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+        lineNumber: 61,
+        columnNumber: 54
+      }, this) }, void 0, false, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+        lineNumber: 61,
+        columnNumber: 17
+      }, this),
+      /* @__PURE__ */ jsxDEV(Route, { path: "/login", element: /* @__PURE__ */ jsxDEV(LoginPage, {}, void 0, false, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+        lineNumber: 62,
+        columnNumber: 47
+      }, this) }, void 0, false, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+        lineNumber: 62,
+        columnNumber: 17
+      }, this),
+      /* @__PURE__ */ jsxDEV(Route, { path: "/register", element: /* @__PURE__ */ jsxDEV(RegisterPage, {}, void 0, false, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+        lineNumber: 63,
+        columnNumber: 50
+      }, this) }, void 0, false, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+        lineNumber: 63,
+        columnNumber: 17
+      }, this),
+      /* @__PURE__ */ jsxDEV(Route, { path: "/about", element: /* @__PURE__ */ jsxDEV(AboutPage, {}, void 0, false, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+        lineNumber: 64,
+        columnNumber: 47
+      }, this) }, void 0, false, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+        lineNumber: 64,
+        columnNumber: 17
+      }, this),
+      /* @__PURE__ */ jsxDEV(Route, { path: "/unauthorized", element: /* @__PURE__ */ jsxDEV(UnauthorizedPage, {}, void 0, false, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+        lineNumber: 65,
+        columnNumber: 54
+      }, this) }, void 0, false, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+        lineNumber: 65,
+        columnNumber: 17
+      }, this),
+      /* @__PURE__ */ jsxDEV(
+        Route,
+        {
+          path: "/my-listings",
+          element: /* @__PURE__ */ jsxDEV(ProtectedRoute, { roles: ["OWNER", "ADMIN"], children: /* @__PURE__ */ jsxDEV(MyListingsPage, {}, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 72,
+            columnNumber: 23
+          }, this) }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 71,
+            columnNumber: 19
+          }, this)
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+          lineNumber: 68,
+          columnNumber: 17
+        },
+        this
+      ),
+      /* @__PURE__ */ jsxDEV(
+        Route,
+        {
+          path: "/list-property",
+          element: /* @__PURE__ */ jsxDEV(ProtectedRoute, { roles: ["OWNER", "ADMIN"], children: /* @__PURE__ */ jsxDEV(ListPropertyPage, {}, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 80,
+            columnNumber: 23
+          }, this) }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 79,
+            columnNumber: 19
+          }, this)
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+          lineNumber: 76,
+          columnNumber: 17
+        },
+        this
+      ),
+      /* @__PURE__ */ jsxDEV(
+        Route,
+        {
+          path: "/owner/dashboard",
+          element: /* @__PURE__ */ jsxDEV(ProtectedRoute, { roles: ["OWNER", "ADMIN"], children: /* @__PURE__ */ jsxDEV(MyListingsPage, {}, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 88,
+            columnNumber: 23
+          }, this) }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 87,
+            columnNumber: 19
+          }, this)
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+          lineNumber: 84,
+          columnNumber: 17
+        },
+        this
+      ),
+      /* @__PURE__ */ jsxDEV(
+        Route,
+        {
+          path: "/owner/listings/create",
+          element: /* @__PURE__ */ jsxDEV(ProtectedRoute, { roles: ["OWNER", "ADMIN"], children: /* @__PURE__ */ jsxDEV(ListPropertyPage, {}, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 96,
+            columnNumber: 23
+          }, this) }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 95,
+            columnNumber: 19
+          }, this)
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+          lineNumber: 92,
+          columnNumber: 17
+        },
+        this
+      ),
+      /* @__PURE__ */ jsxDEV(
+        Route,
+        {
+          path: "/owner/listings/:id/edit",
+          element: /* @__PURE__ */ jsxDEV(ProtectedRoute, { roles: ["OWNER", "ADMIN"], children: /* @__PURE__ */ jsxDEV(ListPropertyPage, {}, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 104,
+            columnNumber: 23
+          }, this) }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 103,
+            columnNumber: 19
+          }, this)
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+          lineNumber: 100,
+          columnNumber: 17
+        },
+        this
+      ),
+      /* @__PURE__ */ jsxDEV(
+        Route,
+        {
+          path: "/admin/dashboard",
+          element: /* @__PURE__ */ jsxDEV(ProtectedRoute, { roles: ["ADMIN"], children: /* @__PURE__ */ jsxDEV(AdminDashboardPage, {}, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 114,
+            columnNumber: 23
+          }, this) }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 113,
+            columnNumber: 19
+          }, this)
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+          lineNumber: 110,
+          columnNumber: 17
+        },
+        this
+      ),
+      /* @__PURE__ */ jsxDEV(
+        Route,
+        {
+          path: "/admin/system",
+          element: /* @__PURE__ */ jsxDEV(ProtectedRoute, { roles: ["ADMIN"], children: /* @__PURE__ */ jsxDEV(AdminSystemPage, {}, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 122,
+            columnNumber: 23
+          }, this) }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 121,
+            columnNumber: 19
+          }, this)
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+          lineNumber: 118,
+          columnNumber: 17
+        },
+        this
+      ),
+      /* @__PURE__ */ jsxDEV(
+        Route,
+        {
+          path: "/my-enquiries",
+          element: /* @__PURE__ */ jsxDEV(ProtectedRoute, { roles: ["SEEKER", "OWNER", "ADMIN"], children: /* @__PURE__ */ jsxDEV(MyEnquiriesPage, {}, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 132,
+            columnNumber: 23
+          }, this) }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 131,
+            columnNumber: 19
+          }, this)
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+          lineNumber: 128,
+          columnNumber: 17
+        },
+        this
+      ),
+      /* @__PURE__ */ jsxDEV(
+        Route,
+        {
+          path: "*",
+          element: /* @__PURE__ */ jsxDEV("div", { className: "flex-1 flex flex-col items-center justify-center p-8 text-center bg-slate-50", children: /* @__PURE__ */ jsxDEV("div", { className: "max-w-md w-full bg-white p-8 rounded-2xl shadow-sm border border-slate-200", children: [
+            /* @__PURE__ */ jsxDEV("h2", { className: "text-3xl font-extrabold text-slate-800", children: "404" }, void 0, false, {
+              fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+              lineNumber: 143,
+              columnNumber: 25
+            }, this),
+            /* @__PURE__ */ jsxDEV("h3", { className: "mt-2 text-lg font-semibold text-slate-700", children: "Page Not Found" }, void 0, false, {
+              fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+              lineNumber: 144,
+              columnNumber: 25
+            }, this),
+            /* @__PURE__ */ jsxDEV("p", { className: "mt-2 text-sm text-slate-500", children: "The requested page does not exist or may have been moved." }, void 0, false, {
+              fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+              lineNumber: 147,
+              columnNumber: 25
+            }, this),
+            /* @__PURE__ */ jsxDEV("div", { className: "mt-6", children: /* @__PURE__ */ jsxDEV(
+              Link,
+              {
+                to: "/",
+                className: "inline-flex items-center justify-center rounded-xl bg-emerald-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-emerald-700 transition",
+                children: "Back to Home"
+              },
+              void 0,
+              false,
+              {
+                fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+                lineNumber: 151,
+                columnNumber: 27
+              },
+              this
+            ) }, void 0, false, {
+              fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+              lineNumber: 150,
+              columnNumber: 25
+            }, this)
+          ] }, void 0, true, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 142,
+            columnNumber: 23
+          }, this) }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+            lineNumber: 141,
+            columnNumber: 19
+          }, this)
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+          lineNumber: 138,
+          columnNumber: 17
+        },
+        this
+      )
+    ] }, void 0, true, {
+      fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+      lineNumber: 57,
+      columnNumber: 15
+    }, this) }, void 0, false, {
+      fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+      lineNumber: 56,
+      columnNumber: 13
+    }, this),
+    /* @__PURE__ */ jsxDEV(Footer, {}, void 0, false, {
+      fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+      lineNumber: 164,
+      columnNumber: 13
+    }, this)
+  ] }, void 0, true, {
+    fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+    lineNumber: 54,
+    columnNumber: 11
+  }, this) }, void 0, false, {
+    fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+    lineNumber: 53,
+    columnNumber: 9
+  }, this) }, void 0, false, {
+    fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+    lineNumber: 52,
+    columnNumber: 7
+  }, this) }, void 0, false, {
+    fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx",
+    lineNumber: 51,
+    columnNumber: 5
+  }, this);
+};
+_c = App;
+export default App;
+var _c;
+$RefreshReg$(_c, "App");
+if (import.meta.hot && !inWebWorker) {
+  window.$RefreshReg$ = prevRefreshReg;
+  window.$RefreshSig$ = prevRefreshSig;
+}
+if (import.meta.hot && !inWebWorker) {
+  RefreshRuntime.__hmr_import(import.meta.url).then((currentExports) => {
+    RefreshRuntime.registerExportsForReactRefresh("C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx", currentExports);
+    import.meta.hot.accept((nextExports) => {
+      if (!nextExports) return;
+      const invalidateMessage = RefreshRuntime.validateRefreshBoundaryAndEnqueueUpdate("C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/App.tsx", currentExports, nextExports);
+      if (invalidateMessage) import.meta.hot.invalidate(invalidateMessage);
+    });
+  });
+}
+
+//# sourceMappingURL=data:application/json;base64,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O0FBQUEsZ0JBQ0MsSUFBRztBQUFBLGdCQUNILFdBQVU7QUFBQSxnQkFBd0o7QUFBQTtBQUFBLGNBRnBLO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQSxZQUtBLEtBTkY7QUFBQTtBQUFBO0FBQUE7QUFBQSxtQkFPQTtBQUFBLGVBZkY7QUFBQTtBQUFBO0FBQUE7QUFBQSxpQkFnQkEsS0FqQkY7QUFBQTtBQUFBO0FBQUE7QUFBQSxpQkFrQkE7QUFBQTtBQUFBLFFBckJKO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQSxNQXNCRztBQUFBLFNBdkdMO0FBQUE7QUFBQTtBQUFBO0FBQUEsV0F5R0EsS0ExR0Y7QUFBQTtBQUFBO0FBQUE7QUFBQSxXQTJHQTtBQUFBLElBQ0EsdUJBQUMsWUFBRDtBQUFBO0FBQUE7QUFBQTtBQUFBLFdBQU87QUFBQSxPQTlHVDtBQUFBO0FBQUE7QUFBQTtBQUFBLFNBK0dBLEtBaEhGO0FBQUE7QUFBQTtBQUFBO0FBQUEsU0FpSEEsS0FsSEY7QUFBQTtBQUFBO0FBQUE7QUFBQSxTQW1IQSxLQXBIRjtBQUFBO0FBQUE7QUFBQTtBQUFBLFNBcUhBO0FBRUo7QUFBRU0sS0F6SFdEO0FBMkhiLGVBQWVBO0FBQUksSUFBQUM7QUFBQSxhQUFBQSxJQUFBIiwibmFtZXMiOlsiQnJvd3NlclJvdXRlciIsIlJvdXRlcyIsIlJvdXRlIiwiTGluayIsIlF1ZXJ5Q2xpZW50IiwiUXVlcnlDbGllbnRQcm92aWRlciIsIkF1dGhQcm92aWRlciIsIk5hdmJhciIsIkZvb3RlciIsIkhvbWVQYWdlIiwiU2VhcmNoUGFnZSIsIlByb3BlcnR5RGV0YWlsUGFnZSIsIkxvZ2luUGFnZSIsIlJlZ2lzdGVyUGFnZSIsIlVuYXV0aG9yaXplZFBhZ2UiLCJBYm91dFBhZ2UiLCJMaXN0UHJvcGVydHlQYWdlIiwiTXlMaXN0aW5nc1BhZ2UiLCJBZG1pbkRhc2hib2FyZFBhZ2UiLCJBZG1pblN5c3RlbVBhZ2UiLCJNeUVucXVpcmllc1BhZ2UiLCJQcm90ZWN0ZWRSb3V0ZSIsInF1ZXJ5Q2xpZW50IiwiZGVmYXVsdE9wdGlvbnMiLCJxdWVyaWVzIiwicmVmZXRjaE9uV2luZG93Rm9jdXMiLCJzdGFsZVRpbWUiLCJBcHAiLCJfYyJdLCJpZ25vcmVMaXN0IjpbXSwic291cmNlcyI6WyJBcHAudHN4Il0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCBSZWFjdCBmcm9tICdyZWFjdCc7XG5pbXBvcnQgeyBCcm93c2VyUm91dGVyLCBSb3V0ZXMsIFJvdXRlLCBMaW5rIH0gZnJvbSAncmVhY3Qtcm91dGVyLWRvbSc7XG5pbXBvcnQgeyBRdWVyeUNsaWVudCwgUXVlcnlDbGllbnRQcm92aWRlciB9IGZyb20gJ0B0YW5zdGFjay9yZWFjdC1xdWVyeSc7XG5pbXBvcnQgeyBBdXRoUHJvdmlkZXIgfSBmcm9tICcuL2NvbnRleHQvQXV0aENvbnRleHQnO1xuaW1wb3J0IHsgTmF2YmFyIH0gZnJvbSAnLi9jb21wb25lbnRzL05hdmJhcic7XG5pbXBvcnQgeyBGb290ZXIgfSBmcm9tICcuL2NvbXBvbmVudHMvRm9vdGVyJztcbmltcG9ydCB7IEhvbWVQYWdlIH0gZnJvbSAnLi9wYWdlcy9Ib21lUGFnZSc7XG5pbXBvcnQgeyBTZWFyY2hQYWdlIH0gZnJvbSAnLi9wYWdlcy9TZWFyY2hQYWdlJztcbmltcG9ydCB7IFByb3BlcnR5RGV0YWlsUGFnZSB9IGZyb20gJy4vcGFnZXMvUHJvcGVydHlEZXRhaWxQYWdlJztcbmltcG9ydCB7IExvZ2luUGFnZSB9IGZyb20gJy4vcGFnZXMvTG9naW5QYWdlJztcbmltcG9ydCB7IFJlZ2lzdGVyUGFnZSB9IGZyb20gJy4vcGFnZXMvUmVnaXN0ZXJQYWdlJztcbmltcG9ydCB7IFVuYXV0aG9yaXplZFBhZ2UgfSBmcm9tICcuL3BhZ2VzL1VuYXV0aG9yaXplZFBhZ2UnO1xuaW1wb3J0IHsgQWJvdXRQYWdlIH0gZnJvbSAnLi9wYWdlcy9BYm91dFBhZ2UnO1xuaW1wb3J0IHsgTGlzdFByb3BlcnR5UGFnZSB9IGZyb20gJy4vcGFnZXMvTGlzdFByb3BlcnR5UGFnZSc7XG5pbXBvcnQgeyBNeUxpc3RpbmdzUGFnZSB9IGZyb20gJy4vcGFnZXMvTXlMaXN0aW5nc1BhZ2UnO1xuaW1wb3J0IHsgQWRtaW5EYXNoYm9hcmRQYWdlIH0gZnJvbSAnLi9wYWdlcy9BZG1pbkRhc2hib2FyZFBhZ2UnO1xuaW1wb3J0IHsgQWRtaW5TeXN0ZW1QYWdlIH0gZnJvbSAnLi9wYWdlcy9BZG1pblN5c3RlbVBhZ2UnO1xuaW1wb3J0IHsgTXlFbnF1aXJpZXNQYWdlIH0gZnJvbSAnLi9wYWdlcy9NeUVucXVpcmllc1BhZ2UnO1xuaW1wb3J0IHsgUHJvdGVjdGVkUm91dGUgfSBmcm9tICcuL2NvbXBvbmVudHMvUHJvdGVjdGVkUm91dGUnO1xuXG5jb25zdCBxdWVyeUNsaWVudCA9IG5ldyBRdWVyeUNsaWVudCh7XG4gIGRlZmF1bHRPcHRpb25zOiB7XG4gICAgcXVlcmllczoge1xuICAgICAgcmVmZXRjaE9uV2luZG93Rm9jdXM6IGZhbHNlLFxuICAgICAgc3RhbGVUaW1lOiAxMDAwICogMTAsIC8vIDEwIHNlY29uZHNcbiAgICB9LFxuICB9LFxufSk7XG5cbmV4cG9ydCBjb25zdCBBcHA6IFJlYWN0LkZDID0gKCkgPT4ge1xuICByZXR1cm4gKFxuICAgIDxRdWVyeUNsaWVudFByb3ZpZGVyIGNsaWVudD17cXVlcnlDbGllbnR9PlxuICAgICAgPEF1dGhQcm92aWRlcj5cbiAgICAgICAgPEJyb3dzZXJSb3V0ZXI+XG4gICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4IGZsZXgtY29sIG1pbi1oLXNjcmVlblwiPlxuICAgICAgICAgICAgPE5hdmJhciAvPlxuICAgICAgICAgICAgPG1haW4gY2xhc3NOYW1lPVwiZmxleC0xIGZsZXggZmxleC1jb2xcIj5cbiAgICAgICAgICAgICAgPFJvdXRlcz5cbiAgICAgICAgICAgICAgICB7LyogUHVibGljIFJvdXRlcyAqL31cbiAgICAgICAgICAgICAgICA8Um91dGUgcGF0aD1cIi9cIiBlbGVtZW50PXs8SG9tZVBhZ2UgLz59IC8+XG4gICAgICAgICAgICAgICAgPFJvdXRlIHBhdGg9XCIvc2VhcmNoXCIgZWxlbWVudD17PFNlYXJjaFBhZ2UgLz59IC8+XG4gICAgICAgICAgICAgICAgPFJvdXRlIHBhdGg9XCIvcHJvcGVydHkvOmlkXCIgZWxlbWVudD17PFByb3BlcnR5RGV0YWlsUGFnZSAvPn0gLz5cbiAgICAgICAgICAgICAgICA8Um91dGUgcGF0aD1cIi9sb2dpblwiIGVsZW1lbnQ9ezxMb2dpblBhZ2UgLz59IC8+XG4gICAgICAgICAgICAgICAgPFJvdXRlIHBhdGg9XCIvcmVnaXN0ZXJcIiBlbGVtZW50PXs8UmVnaXN0ZXJQYWdlIC8+fSAvPlxuICAgICAgICAgICAgICAgIDxSb3V0ZSBwYXRoPVwiL2Fib3V0XCIgZWxlbWVudD17PEFib3V0UGFnZSAvPn0gLz5cbiAgICAgICAgICAgICAgICA8Um91dGUgcGF0aD1cIi91bmF1dGhvcml6ZWRcIiBlbGVtZW50PXs8VW5hdXRob3JpemVkUGFnZSAvPn0gLz5cblxuICAgICAgICAgICAgICAgIHsvKiBPd25lciBQcm90ZWN0ZWQgUm91dGVzICovfVxuICAgICAgICAgICAgICAgIDxSb3V0ZVxuICAgICAgICAgICAgICAgICAgcGF0aD1cIi9teS1saXN0aW5nc1wiXG4gICAgICAgICAgICAgICAgICBlbGVtZW50PXtcbiAgICAgICAgICAgICAgICAgICAgPFByb3RlY3RlZFJvdXRlIHJvbGVzPXtbJ09XTkVSJywgJ0FETUlOJ119PlxuICAgICAgICAgICAgICAgICAgICAgIDxNeUxpc3RpbmdzUGFnZSAvPlxuICAgICAgICAgICAgICAgICAgICA8L1Byb3RlY3RlZFJvdXRlPlxuICAgICAgICAgICAgICAgICAgfVxuICAgICAgICAgICAgICAgIC8+XG4gICAgICAgICAgICAgICAgPFJvdXRlXG4gICAgICAgICAgICAgICAgICBwYXRoPVwiL2xpc3QtcHJvcGVydHlcIlxuICAgICAgICAgICAgICAgICAgZWxlbWVudD17XG4gICAgICAgICAgICAgICAgICAgIDxQcm90ZWN0ZWRSb3V0ZSByb2xlcz17WydPV05FUicsICdBRE1JTiddfT5cbiAgICAgICAgICAgICAgICAgICAgICA8TGlzdFByb3BlcnR5UGFnZSAvPlxuICAgICAgICAgICAgICAgICAgICA8L1Byb3RlY3RlZFJvdXRlPlxuICAgICAgICAgICAgICAgICAgfVxuICAgICAgICAgICAgICAgIC8+XG4gICAgICAgICAgICAgICAgPFJvdXRlXG4gICAgICAgICAgICAgICAgICBwYXRoPVwiL293bmVyL2Rhc2hib2FyZFwiXG4gICAgICAgICAgICAgICAgICBlbGVtZW50PXtcbiAgICAgICAgICAgICAgICAgICAgPFByb3RlY3RlZFJvdXRlIHJvbGVzPXtbJ09XTkVSJywgJ0FETUlOJ119PlxuICAgICAgICAgICAgICAgICAgICAgIDxNeUxpc3RpbmdzUGFnZSAvPlxuICAgICAgICAgICAgICAgICAgICA8L1Byb3RlY3RlZFJvdXRlPlxuICAgICAgICAgICAgICAgICAgfVxuICAgICAgICAgICAgICAgIC8+XG4gICAgICAgICAgICAgICAgPFJvdXRlXG4gICAgICAgICAgICAgICAgICBwYXRoPVwiL293bmVyL2xpc3RpbmdzL2NyZWF0ZVwiXG4gICAgICAgICAgICAgICAgICBlbGVtZW50PXtcbiAgICAgICAgICAgICAgICAgICAgPFByb3RlY3RlZFJvdXRlIHJvbGVzPXtbJ09XTkVSJywgJ0FETUlOJ119PlxuICAgICAgICAgICAgICAgICAgICAgIDxMaXN0UHJvcGVydHlQYWdlIC8+XG4gICAgICAgICAgICAgICAgICAgIDwvUHJvdGVjdGVkUm91dGU+XG4gICAgICAgICAgICAgICAgICB9XG4gICAgICAgICAgICAgICAgLz5cbiAgICAgICAgICAgICAgICA8Um91dGVcbiAgICAgICAgICAgICAgICAgIHBhdGg9XCIvb3duZXIvbGlzdGluZ3MvOmlkL2VkaXRcIlxuICAgICAgICAgICAgICAgICAgZWxlbWVudD17XG4gICAgICAgICAgICAgICAgICAgIDxQcm90ZWN0ZWRSb3V0ZSByb2xlcz17WydPV05FUicsICdBRE1JTiddfT5cbiAgICAgICAgICAgICAgICAgICAgICA8TGlzdFByb3BlcnR5UGFnZSAvPlxuICAgICAgICAgICAgICAgICAgICA8L1Byb3RlY3RlZFJvdXRlPlxuICAgICAgICAgICAgICAgICAgfVxuICAgICAgICAgICAgICAgIC8+XG5cbiAgICAgICAgICAgICAgICB7LyogQWRtaW4gUHJvdGVjdGVkIFJvdXRlcyAqL31cbiAgICAgICAgICAgICAgICA8Um91dGVcbiAgICAgICAgICAgICAgICAgIHBhdGg9XCIvYWRtaW4vZGFzaGJvYXJkXCJcbiAgICAgICAgICAgICAgICAgIGVsZW1lbnQ9e1xuICAgICAgICAgICAgICAgICAgICA8UHJvdGVjdGVkUm91dGUgcm9sZXM9e1snQURNSU4nXX0+XG4gICAgICAgICAgICAgICAgICAgICAgPEFkbWluRGFzaGJvYXJkUGFnZSAvPlxuICAgICAgICAgICAgICAgICAgICA8L1Byb3RlY3RlZFJvdXRlPlxuICAgICAgICAgICAgICAgICAgfVxuICAgICAgICAgICAgICAgIC8+XG4gICAgICAgICAgICAgICAgPFJvdXRlXG4gICAgICAgICAgICAgICAgICBwYXRoPVwiL2FkbWluL3N5c3RlbVwiXG4gICAgICAgICAgICAgICAgICBlbGVtZW50PXtcbiAgICAgICAgICAgICAgICAgICAgPFByb3RlY3RlZFJvdXRlIHJvbGVzPXtbJ0FETUlOJ119PlxuICAgICAgICAgICAgICAgICAgICAgIDxBZG1pblN5c3RlbVBhZ2UgLz5cbiAgICAgICAgICAgICAgICAgICAgPC9Qcm90ZWN0ZWRSb3V0ZT5cbiAgICAgICAgICAgICAgICAgIH1cbiAgICAgICAgICAgICAgICAvPlxuXG4gICAgICAgICAgICAgICAgey8qIFNlZWtlciBQcm90ZWN0ZWQgUm91dGVzICovfVxuICAgICAgICAgICAgICAgIDxSb3V0ZVxuICAgICAgICAgICAgICAgICAgcGF0aD1cIi9teS1lbnF1aXJpZXNcIlxuICAgICAgICAgICAgICAgICAgZWxlbWVudD17XG4gICAgICAgICAgICAgICAgICAgIDxQcm90ZWN0ZWRSb3V0ZSByb2xlcz17WydTRUVLRVInLCAnT1dORVInLCAnQURNSU4nXX0+XG4gICAgICAgICAgICAgICAgICAgICAgPE15RW5xdWlyaWVzUGFnZSAvPlxuICAgICAgICAgICAgICAgICAgICA8L1Byb3RlY3RlZFJvdXRlPlxuICAgICAgICAgICAgICAgICAgfVxuICAgICAgICAgICAgICAgIC8+XG5cbiAgICAgICAgICAgICAgICB7LyogNDA0IE5vdCBGb3VuZCBDYXRjaC1BbGwgKi99XG4gICAgICAgICAgICAgICAgPFJvdXRlXG4gICAgICAgICAgICAgICAgICBwYXRoPVwiKlwiXG4gICAgICAgICAgICAgICAgICBlbGVtZW50PXtcbiAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4LTEgZmxleCBmbGV4LWNvbCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgcC04IHRleHQtY2VudGVyIGJnLXNsYXRlLTUwXCI+XG4gICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJtYXgtdy1tZCB3LWZ1bGwgYmctd2hpdGUgcC04IHJvdW5kZWQtMnhsIHNoYWRvdy1zbSBib3JkZXIgYm9yZGVyLXNsYXRlLTIwMFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgPGgyIGNsYXNzTmFtZT1cInRleHQtM3hsIGZvbnQtZXh0cmFib2xkIHRleHQtc2xhdGUtODAwXCI+NDA0PC9oMj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxoMyBjbGFzc05hbWU9XCJtdC0yIHRleHQtbGcgZm9udC1zZW1pYm9sZCB0ZXh0LXNsYXRlLTcwMFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICBQYWdlIE5vdCBGb3VuZFxuICAgICAgICAgICAgICAgICAgICAgICAgPC9oMz5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cIm10LTIgdGV4dC1zbSB0ZXh0LXNsYXRlLTUwMFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICBUaGUgcmVxdWVzdGVkIHBhZ2UgZG9lcyBub3QgZXhpc3Qgb3IgbWF5IGhhdmUgYmVlbiBtb3ZlZC5cbiAgICAgICAgICAgICAgICAgICAgICAgIDwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwibXQtNlwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICA8TGlua1xuICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRvPVwiL1wiXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPVwiaW5saW5lLWZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHJvdW5kZWQteGwgYmctZW1lcmFsZC02MDAgcHgtNCBweS0yIHRleHQtc20gZm9udC1zZW1pYm9sZCB0ZXh0LXdoaXRlIHNoYWRvdy1zbSBob3ZlcjpiZy1lbWVyYWxkLTcwMCB0cmFuc2l0aW9uXCJcbiAgICAgICAgICAgICAgICAgICAgICAgICAgPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIEJhY2sgdG8gSG9tZVxuICAgICAgICAgICAgICAgICAgICAgICAgICA8L0xpbms+XG4gICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICB9XG4gICAgICAgICAgICAgICAgLz5cbiAgICAgICAgICAgICAgPC9Sb3V0ZXM+XG4gICAgICAgICAgICA8L21haW4+XG4gICAgICAgICAgICA8Rm9vdGVyIC8+XG4gICAgICAgICAgPC9kaXY+XG4gICAgICAgIDwvQnJvd3NlclJvdXRlcj5cbiAgICAgIDwvQXV0aFByb3ZpZGVyPlxuICAgIDwvUXVlcnlDbGllbnRQcm92aWRlcj5cbiAgKTtcbn07XG5cbmV4cG9ydCBkZWZhdWx0IEFwcDtcbiJdLCJmaWxlIjoiQzovVXNlcnMvcHJhandhbC9PbmVEcml2ZS9EZXNrdG9wLzNyZCBzZW0gcHJvamVjdC9jbGllbnQvc3JjL0FwcC50c3gifQ==

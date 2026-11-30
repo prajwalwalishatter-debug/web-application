@@ -1,0 +1,1 @@
+C:/Users/prajwal/OneDrive/Desktop/3rd sem project/node_modules/@embedded-postgres/windows-x64/native/bin/postgres.exe "-D" "C:\Users\prajwal\OneDrive\Desktop\3rd sem project\server\.data\postgres" "-p" "5432"

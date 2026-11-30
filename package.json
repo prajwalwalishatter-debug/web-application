@@ -1,0 +1,38 @@
+{
+  "name": "real-estate-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Full-stack Real Estate Listing Platform with Map Search",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "start:pg": "node server/scripts/embedded-pg.mjs",
+    "start:all": "concurrently -k -n \"db,server,client\" -c \"magenta,blue,green\" \"npm run start:pg\" \"npm run dev:server\" \"npm run dev:client\"",
+    "dev": "concurrently -n \"server,client\" -c \"blue,green\" \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:client": "npm run dev --workspace=client",
+    "dev:server": "npm run dev --workspace=server",
+    "build": "npm run build --workspace=server && npm run build --workspace=client",
+    "lint": "eslint .",
+    "typecheck": "npm run typecheck --workspace=server && npm run typecheck --workspace=client",
+    "test": "npm run test --workspace=server",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "db:generate": "npm run prisma:generate --workspace=server",
+    "db:validate": "npm run prisma:validate --workspace=server",
+    "db:migrate": "npm run prisma:migrate:dev --workspace=server",
+    "db:migrate:deploy": "npm run prisma:migrate:deploy --workspace=server",
+    "db:seed": "npm run prisma:seed --workspace=server",
+    "db:studio": "npm run prisma:studio --workspace=server"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.21.0",
+    "concurrently": "^9.1.2",
+    "eslint": "^9.21.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.0"
+  }
+}

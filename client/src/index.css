@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    sans-serif;
+  color-scheme: light;
+
+  /* Theme & Background Wallpaper Variables */
+  --bg-page: #f8fafc;
+  --bg-page-pattern: radial-gradient(circle, rgba(16, 185, 129, 0.05) 1.2px, transparent 1.2px);
+  --bg-page-pattern-size: 24px 24px;
+  --bg-hero: url('/images/hero-bg.webp');
+  --bg-hero-mobile: url('/images/hero-bg-mobile.webp');
+  --bg-hero-svg: url('/images/hero-bg.svg');
+  --bg-hero-overlay: radial-gradient(ellipse at 50% 45%, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.72) 55%, rgba(255, 255, 255, 0.35) 100%);
+  --hero-fade-bottom: linear-gradient(to bottom, rgba(248, 250, 252, 0) 0%, rgba(248, 250, 252, 0.7) 65%, #f8fafc 100%);
+}
+
+/* Dark Mode Variant (activated when .dark or data-theme="dark" is enabled) */
+.dark,
+[data-theme='dark'] {
+  --bg-page: #0a0f0d;
+  --bg-page-pattern: radial-gradient(circle, rgba(52, 211, 153, 0.07) 1.2px, transparent 1.2px);
+  --bg-hero: url('/images/hero-bg-dark.webp');
+  --bg-hero-mobile: url('/images/hero-bg-dark.webp');
+  --bg-hero-svg: url('/images/hero-bg-dark.svg');
+  --bg-hero-overlay: radial-gradient(ellipse at 50% 45%, rgba(10, 15, 13, 0.88) 0%, rgba(10, 15, 13, 0.70) 55%, rgba(10, 15, 13, 0.35) 100%);
+  --hero-fade-bottom: linear-gradient(to bottom, rgba(10, 15, 13, 0) 0%, rgba(10, 15, 13, 0.7) 65%, #0a0f0d 100%);
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  background-image: var(--bg-page-pattern);
+  background-size: var(--bg-page-pattern-size);
+  background-attachment: fixed;
+}
+
+/* Ensure map container, cards, forms, and tables stay opaque over the body pattern */
+.leaflet-container {
+  background: #f1f5f9 !important;
+}
+
+/* Floating animation for subtle pins if added */
+@keyframes subtle-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-subtle-float {
+  animation: subtle-float 6s ease-in-out infinite;
+}
+
+/* Respect user's motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .animate-subtle-float {
+    animation: none !important;
+  }
+}
+
+/* Leaflet Price Pill Markers */
+.estate-marker-container {
+  background: transparent;
+  border: none;
+}
+
+.estate-pill {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 9999px;
+  font-family: Inter, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 1.2;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  white-space: nowrap;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+  cursor: pointer;
+  text-align: center;
+  border: 1.5px solid #ffffff;
+}
+
+.estate-pill-sale {
+  background-color: #059669;
+  color: #ffffff;
+}
+
+.estate-pill-rent {
+  background-color: #0d9488;
+  color: #ffffff;
+}
+
+.estate-pill-booked {
+  background-color: #64748b !important;
+  color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+}
+
+.estate-pill-sold {
+  background-color: #334155 !important;
+  color: #94a3b8 !important;
+  border-color: #64748b !important;
+}
+
+.estate-pill:hover,
+.estate-pill.is-active {
+  transform: scale(1.18);
+  background-color: #047857;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  outline: 3px solid rgba(16, 185, 129, 0.45);
+  z-index: 1000 !important;
+}
+
+/* Cluster styling override matching emerald palette */
+.marker-cluster-small div {
+  background-color: rgba(16, 185, 129, 0.8) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}
+
+.marker-cluster-medium div {
+  background-color: rgba(5, 150, 105, 0.85) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}
+
+.marker-cluster-large div {
+  background-color: rgba(4, 120, 87, 0.9) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}

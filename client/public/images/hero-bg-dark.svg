@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <!-- Dark deep green-black gradient -->
+    <linearGradient id="bgDarkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04140f" />
+      <stop offset="50%" stop-color="#020d09" />
+      <stop offset="100%" stop-color="#010806" />
+    </linearGradient>
+
+    <linearGradient id="contourDarkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.14" />
+    </linearGradient>
+
+    <radialGradient id="centerDarkFade" cx="50%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#020b08" stop-opacity="0.88" />
+      <stop offset="60%" stop-color="#020b08" stop-opacity="0.60" />
+      <stop offset="100%" stop-color="#020b08" stop-opacity="0.10" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bgDarkGrad)" />
+  <g id="street-grid-dark"><line x1="-50" y1="216" x2="1970" y2="810" stroke="#10b981" stroke-width="2.5" stroke-opacity="0.12" stroke-dasharray="10 4" />
+    <line x1="1632" y1="-50" x2="288" y2="1130" stroke="#10b981" stroke-width="2" stroke-opacity="0.10" />
+    <line x1="-50" y1="594" x2="1970" y2="378" stroke="#10b981" stroke-width="1.8" stroke-opacity="0.10" />
+    <line x1="0" y1="0" x2="0" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="120" y1="0" x2="120" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="240" y1="0" x2="240" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="360" y1="0" x2="360" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="480" y1="0" x2="480" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="600" y1="0" x2="600" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="720" y1="0" x2="720" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="840" y1="0" x2="840" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="960" y1="0" x2="960" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="1080" y1="0" x2="1080" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="1200" y1="0" x2="1200" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="1320" y1="0" x2="1320" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="1440" y1="0" x2="1440" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="1560" y1="0" x2="1560" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="1680" y1="0" x2="1680" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="1800" y1="0" x2="1800" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="1920" y1="0" x2="1920" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="0" x2="1920" y2="0" stroke="#34d399" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="0" y1="120" x2="1920" y2="120" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="240" x2="1920" y2="240" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="360" x2="1920" y2="360" stroke="#34d399" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="0" y1="480" x2="1920" y2="480" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="600" x2="1920" y2="600" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="720" x2="1920" y2="720" stroke="#34d399" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="0" y1="840" x2="1920" y2="840" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="960" x2="1920" y2="960" stroke="#34d399" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="1080" x2="1920" y2="1080" stroke="#34d399" stroke-width="1" stroke-opacity="0.08" /></g>
+  <g id="roundabouts-dark">
+    <circle cx="345.59999999999997" cy="345.6" r="36" fill="none" stroke="#10b981" stroke-width="1.8" stroke-opacity="0.15" stroke-dasharray="6 3" />
+    <circle cx="345.59999999999997" cy="345.6" r="16.2" fill="#064e3b" fill-opacity="0.3" stroke="#10b981" stroke-width="1" stroke-opacity="0.18" />
+    <circle cx="345.59999999999997" cy="345.6" r="3" fill="#34d399" fill-opacity="0.4" />
+  
+
+    <circle cx="1574.3999999999999" cy="280.8" r="42" fill="none" stroke="#10b981" stroke-width="1.8" stroke-opacity="0.15" stroke-dasharray="6 3" />
+    <circle cx="1574.3999999999999" cy="280.8" r="18.900000000000002" fill="#064e3b" fill-opacity="0.3" stroke="#10b981" stroke-width="1" stroke-opacity="0.18" />
+    <circle cx="1574.3999999999999" cy="280.8" r="3" fill="#34d399" fill-opacity="0.4" />
+  
+
+    <circle cx="230.39999999999998" cy="777.6" r="28" fill="none" stroke="#10b981" stroke-width="1.8" stroke-opacity="0.15" stroke-dasharray="6 3" />
+    <circle cx="230.39999999999998" cy="777.6" r="12.6" fill="#064e3b" fill-opacity="0.3" stroke="#10b981" stroke-width="1" stroke-opacity="0.18" />
+    <circle cx="230.39999999999998" cy="777.6" r="3" fill="#34d399" fill-opacity="0.4" />
+  
+
+    <circle cx="1651.2" cy="799.2" r="34" fill="none" stroke="#10b981" stroke-width="1.8" stroke-opacity="0.15" stroke-dasharray="6 3" />
+    <circle cx="1651.2" cy="799.2" r="15.3" fill="#064e3b" fill-opacity="0.3" stroke="#10b981" stroke-width="1" stroke-opacity="0.18" />
+    <circle cx="1651.2" cy="799.2" r="3" fill="#34d399" fill-opacity="0.4" />
+  </g>
+  <g id="contour-lines-dark" fill="none" stroke="url(#contourDarkGrad)" stroke-width="1.3">
+    <path d="M -100 162 C 480 54, 864 302.40000000000003, 1440 129.6 C 1728 54, 2016 194.4, 2020 108" stroke-dasharray="none" />
+    <path d="M -100 302.40000000000003 C 384 194.4, 960 453.59999999999997, 1344 237.6 C 1689.6 151.20000000000002, 2016 345.6, 2020 270" stroke-dasharray="6 4" />
+    <path d="M -100 453.59999999999997 C 288 378, 768 594, 1248 410.4 C 1632 302.40000000000003, 1920 518.4, 2020 432" stroke-dasharray="none" />
+    <path d="M -100 648 C 576 540, 1056 777.6, 1536 626.4 C 1824 561.6, 2016 702, 2020 626.4" stroke-dasharray="6 4" />
+    <path d="M -100 842.4 C 422.4 734.4000000000001, 921.5999999999999 950.4, 1497.6000000000001 799.2 C 1766.4 756, 2016 885.5999999999999, 2020 810" stroke-dasharray="none" />
+    <path d="M -100 993.6 C 345.59999999999997 907.1999999999999, 998.4000000000001 1058.4, 1574.3999999999999 950.4, 2020 972" stroke-dasharray="6 4" />
+  </g>
+  <g id="houses-dark">
+    <g transform="translate(230.39999999999998, 259.2) scale(1)">
+      <rect x="-12" y="-2" width="24" height="18" rx="2" fill="#064e3b" fill-opacity="0.6" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.35" />
+      <polygon points="0,-14 -15,-2 15,-2" fill="#022c22" fill-opacity="0.7" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.4" />
+      <rect x="-3" y="6" width="6" height="10" rx="1" fill="#10b981" fill-opacity="0.3" />
+      <rect x="-9" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+      <rect x="5" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+    </g>
+  
+
+    <g transform="translate(499.20000000000005, 237.6) scale(0.85)">
+      <rect x="-12" y="-2" width="24" height="18" rx="2" fill="#064e3b" fill-opacity="0.6" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.35" />
+      <polygon points="0,-14 -15,-2 15,-2" fill="#022c22" fill-opacity="0.7" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.4" />
+      <rect x="-3" y="6" width="6" height="10" rx="1" fill="#10b981" fill-opacity="0.3" />
+      <rect x="-9" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+      <rect x="5" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+    </g>
+  
+
+    <g transform="translate(1382.3999999999999, 216) scale(0.9)">
+      <rect x="-12" y="-2" width="24" height="18" rx="2" fill="#064e3b" fill-opacity="0.6" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.35" />
+      <polygon points="0,-14 -15,-2 15,-2" fill="#022c22" fill-opacity="0.7" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.4" />
+      <rect x="-3" y="6" width="6" height="10" rx="1" fill="#10b981" fill-opacity="0.3" />
+      <rect x="-9" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+      <rect x="5" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+    </g>
+  
+
+    <g transform="translate(1689.6, 345.6) scale(1.1)">
+      <rect x="-12" y="-2" width="24" height="18" rx="2" fill="#064e3b" fill-opacity="0.6" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.35" />
+      <polygon points="0,-14 -15,-2 15,-2" fill="#022c22" fill-opacity="0.7" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.4" />
+      <rect x="-3" y="6" width="6" height="10" rx="1" fill="#10b981" fill-opacity="0.3" />
+      <rect x="-9" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+      <rect x="5" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+    </g>
+  
+
+    <g transform="translate(153.6, 777.6) scale(0.9)">
+      <rect x="-12" y="-2" width="24" height="18" rx="2" fill="#064e3b" fill-opacity="0.6" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.35" />
+      <polygon points="0,-14 -15,-2 15,-2" fill="#022c22" fill-opacity="0.7" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.4" />
+      <rect x="-3" y="6" width="6" height="10" rx="1" fill="#10b981" fill-opacity="0.3" />
+      <rect x="-9" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+      <rect x="5" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+    </g>
+  
+
+    <g transform="translate(422.4, 842.4) scale(1)">
+      <rect x="-12" y="-2" width="24" height="18" rx="2" fill="#064e3b" fill-opacity="0.6" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.35" />
+      <polygon points="0,-14 -15,-2 15,-2" fill="#022c22" fill-opacity="0.7" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.4" />
+      <rect x="-3" y="6" width="6" height="10" rx="1" fill="#10b981" fill-opacity="0.3" />
+      <rect x="-9" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+      <rect x="5" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+    </g>
+  
+
+    <g transform="translate(1536, 734.4000000000001) scale(0.95)">
+      <rect x="-12" y="-2" width="24" height="18" rx="2" fill="#064e3b" fill-opacity="0.6" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.35" />
+      <polygon points="0,-14 -15,-2 15,-2" fill="#022c22" fill-opacity="0.7" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.4" />
+      <rect x="-3" y="6" width="6" height="10" rx="1" fill="#10b981" fill-opacity="0.3" />
+      <rect x="-9" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+      <rect x="5" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+    </g>
+  
+
+    <g transform="translate(1747.2, 820.8) scale(1.05)">
+      <rect x="-12" y="-2" width="24" height="18" rx="2" fill="#064e3b" fill-opacity="0.6" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.35" />
+      <polygon points="0,-14 -15,-2 15,-2" fill="#022c22" fill-opacity="0.7" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.4" />
+      <rect x="-3" y="6" width="6" height="10" rx="1" fill="#10b981" fill-opacity="0.3" />
+      <rect x="-9" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+      <rect x="5" y="1" width="4" height="4" fill="#34d399" fill-opacity="0.3" />
+    </g>
+  </g>
+  <g id="location-pins-dark">
+    <g transform="translate(153.6, 194.4) rotate(-6) scale(1.1)">
+      <ellipse cx="0" cy="18" rx="10" ry="4" fill="#000000" fill-opacity="0.4" />
+      <circle cx="0" cy="0" r="18" fill="#10b981" fill-opacity="0.12" />
+      <path d="M 0 -16 C -9 -16 -16 -9 -16 0 C -16 9 -3 18 0 24 C 3 18 16 9 16 0 C 16 -9 9 -16 0 -16 Z" 
+            fill="#10b981" fill-opacity="0.4" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.6" />
+      <circle cx="0" cy="-2" r="5" fill="#064e3b" fill-opacity="0.9" />
+      <circle cx="0" cy="-2" r="2.5" fill="#34d399" fill-opacity="0.8" />
+    </g>
+  
+
+    <g transform="translate(422.4, 129.6) rotate(5) scale(0.85)">
+      <ellipse cx="0" cy="18" rx="10" ry="4" fill="#000000" fill-opacity="0.4" />
+      <circle cx="0" cy="0" r="18" fill="#10b981" fill-opacity="0.12" />
+      <path d="M 0 -16 C -9 -16 -16 -9 -16 0 C -16 9 -3 18 0 24 C 3 18 16 9 16 0 C 16 -9 9 -16 0 -16 Z" 
+            fill="#10b981" fill-opacity="0.4" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.6" />
+      <circle cx="0" cy="-2" r="5" fill="#064e3b" fill-opacity="0.9" />
+      <circle cx="0" cy="-2" r="2.5" fill="#34d399" fill-opacity="0.8" />
+    </g>
+  
+
+    <g transform="translate(1497.6000000000001, 151.20000000000002) rotate(-4) scale(0.95)">
+      <ellipse cx="0" cy="18" rx="10" ry="4" fill="#000000" fill-opacity="0.4" />
+      <circle cx="0" cy="0" r="18" fill="#10b981" fill-opacity="0.12" />
+      <path d="M 0 -16 C -9 -16 -16 -9 -16 0 C -16 9 -3 18 0 24 C 3 18 16 9 16 0 C 16 -9 9 -16 0 -16 Z" 
+            fill="#10b981" fill-opacity="0.4" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.6" />
+      <circle cx="0" cy="-2" r="5" fill="#064e3b" fill-opacity="0.9" />
+      <circle cx="0" cy="-2" r="2.5" fill="#34d399" fill-opacity="0.8" />
+    </g>
+  
+
+    <g transform="translate(1766.4, 237.6) rotate(8) scale(1.15)">
+      <ellipse cx="0" cy="18" rx="10" ry="4" fill="#000000" fill-opacity="0.4" />
+      <circle cx="0" cy="0" r="18" fill="#10b981" fill-opacity="0.12" />
+      <path d="M 0 -16 C -9 -16 -16 -9 -16 0 C -16 9 -3 18 0 24 C 3 18 16 9 16 0 C 16 -9 9 -16 0 -16 Z" 
+            fill="#10b981" fill-opacity="0.4" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.6" />
+      <circle cx="0" cy="-2" r="5" fill="#064e3b" fill-opacity="0.9" />
+      <circle cx="0" cy="-2" r="2.5" fill="#34d399" fill-opacity="0.8" />
+    </g>
+  
+
+    <g transform="translate(115.19999999999999, 626.4) rotate(3) scale(0.9)">
+      <ellipse cx="0" cy="18" rx="10" ry="4" fill="#000000" fill-opacity="0.4" />
+      <circle cx="0" cy="0" r="18" fill="#10b981" fill-opacity="0.12" />
+      <path d="M 0 -16 C -9 -16 -16 -9 -16 0 C -16 9 -3 18 0 24 C 3 18 16 9 16 0 C 16 -9 9 -16 0 -16 Z" 
+            fill="#10b981" fill-opacity="0.4" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.6" />
+      <circle cx="0" cy="-2" r="5" fill="#064e3b" fill-opacity="0.9" />
+      <circle cx="0" cy="-2" r="2.5" fill="#34d399" fill-opacity="0.8" />
+    </g>
+  
+
+    <g transform="translate(1804.8, 583.2) rotate(-7) scale(0.85)">
+      <ellipse cx="0" cy="18" rx="10" ry="4" fill="#000000" fill-opacity="0.4" />
+      <circle cx="0" cy="0" r="18" fill="#10b981" fill-opacity="0.12" />
+      <path d="M 0 -16 C -9 -16 -16 -9 -16 0 C -16 9 -3 18 0 24 C 3 18 16 9 16 0 C 16 -9 9 -16 0 -16 Z" 
+            fill="#10b981" fill-opacity="0.4" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.6" />
+      <circle cx="0" cy="-2" r="5" fill="#064e3b" fill-opacity="0.9" />
+      <circle cx="0" cy="-2" r="2.5" fill="#34d399" fill-opacity="0.8" />
+    </g>
+  
+
+    <g transform="translate(268.8, 885.5999999999999) rotate(6) scale(1.05)">
+      <ellipse cx="0" cy="18" rx="10" ry="4" fill="#000000" fill-opacity="0.4" />
+      <circle cx="0" cy="0" r="18" fill="#10b981" fill-opacity="0.12" />
+      <path d="M 0 -16 C -9 -16 -16 -9 -16 0 C -16 9 -3 18 0 24 C 3 18 16 9 16 0 C 16 -9 9 -16 0 -16 Z" 
+            fill="#10b981" fill-opacity="0.4" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.6" />
+      <circle cx="0" cy="-2" r="5" fill="#064e3b" fill-opacity="0.9" />
+      <circle cx="0" cy="-2" r="2.5" fill="#34d399" fill-opacity="0.8" />
+    </g>
+  
+
+    <g transform="translate(1651.2, 907.1999999999999) rotate(-5) scale(1.1)">
+      <ellipse cx="0" cy="18" rx="10" ry="4" fill="#000000" fill-opacity="0.4" />
+      <circle cx="0" cy="0" r="18" fill="#10b981" fill-opacity="0.12" />
+      <path d="M 0 -16 C -9 -16 -16 -9 -16 0 C -16 9 -3 18 0 24 C 3 18 16 9 16 0 C 16 -9 9 -16 0 -16 Z" 
+            fill="#10b981" fill-opacity="0.4" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.6" />
+      <circle cx="0" cy="-2" r="5" fill="#064e3b" fill-opacity="0.9" />
+      <circle cx="0" cy="-2" r="2.5" fill="#34d399" fill-opacity="0.8" />
+    </g>
+  </g>
+  <rect width="1920" height="1080" fill="url(#centerDarkFade)" pointer-events="none" />
+</svg>

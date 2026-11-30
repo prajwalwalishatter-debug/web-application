@@ -1,0 +1,286 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/ApiHealthStatus.tsx");import __vite__cjsImport0_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=c57fdf38"; const jsxDEV = __vite__cjsImport0_react_jsxDevRuntime["jsxDEV"];
+import * as RefreshRuntime from "/@react-refresh";
+const inWebWorker = typeof WorkerGlobalScope !== "undefined" && self instanceof WorkerGlobalScope;
+let prevRefreshReg;
+let prevRefreshSig;
+if (import.meta.hot && !inWebWorker) {
+  if (!window.$RefreshReg$) {
+    throw new Error(
+      "@vitejs/plugin-react can't detect preamble. Something is wrong."
+    );
+  }
+  prevRefreshReg = window.$RefreshReg$;
+  prevRefreshSig = window.$RefreshSig$;
+  window.$RefreshReg$ = RefreshRuntime.getRefreshReg("C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx");
+  window.$RefreshSig$ = RefreshRuntime.createSignatureFunctionForTransform;
+}
+var _s = $RefreshSig$();
+import { useQuery } from "/node_modules/.vite/deps/@tanstack_react-query.js?v=c57fdf38";
+import { apiClient } from "/src/lib/api.ts";
+import { CheckCircle2, AlertCircle, Loader2, RefreshCw, Server } from "/node_modules/.vite/deps/lucide-react.js?v=c57fdf38";
+export const ApiHealthStatus = () => {
+  _s();
+  const { data, isLoading, isError, error, refetch, isFetching } = useQuery({
+    queryKey: ["backend-health"],
+    queryFn: () => apiClient.checkHealth(),
+    retry: 2,
+    refetchInterval: 3e4
+    // Periodically check every 30 seconds
+  });
+  return /* @__PURE__ */ jsxDEV("div", { className: "rounded-xl border border-slate-200 bg-white p-6 shadow-sm", children: [
+    /* @__PURE__ */ jsxDEV("div", { className: "flex items-center justify-between pb-4 border-b border-slate-100", children: [
+      /* @__PURE__ */ jsxDEV("div", { className: "flex items-center gap-2.5", children: [
+        /* @__PURE__ */ jsxDEV("div", { className: "flex h-9 w-9 items-center justify-center rounded-lg bg-slate-100 text-slate-700", children: /* @__PURE__ */ jsxDEV(Server, { className: "h-5 w-5" }, void 0, false, {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+          lineNumber: 38,
+          columnNumber: 13
+        }, this) }, void 0, false, {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+          lineNumber: 37,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV("div", { children: [
+          /* @__PURE__ */ jsxDEV("h3", { className: "text-sm font-semibold text-slate-900", children: "Backend API Health Monitor" }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+            lineNumber: 41,
+            columnNumber: 13
+          }, this),
+          /* @__PURE__ */ jsxDEV("p", { className: "text-xs text-slate-500", children: "Live connection check with Node.js Express server" }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+            lineNumber: 42,
+            columnNumber: 13
+          }, this)
+        ] }, void 0, true, {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+          lineNumber: 40,
+          columnNumber: 11
+        }, this)
+      ] }, void 0, true, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+        lineNumber: 36,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV(
+        "button",
+        {
+          onClick: () => void refetch(),
+          disabled: isFetching,
+          className: "inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 shadow-sm hover:bg-slate-50 disabled:opacity-50 transition",
+          title: "Refresh API Status",
+          children: [
+            /* @__PURE__ */ jsxDEV(
+              RefreshCw,
+              {
+                className: `h-3.5 w-3.5 ${isFetching ? "animate-spin text-emerald-600" : ""}`
+              },
+              void 0,
+              false,
+              {
+                fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+                lineNumber: 54,
+                columnNumber: 11
+              },
+              this
+            ),
+            /* @__PURE__ */ jsxDEV("span", { children: "Check Now" }, void 0, false, {
+              fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+              lineNumber: 57,
+              columnNumber: 11
+            }, this)
+          ]
+        },
+        void 0,
+        true,
+        {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+          lineNumber: 48,
+          columnNumber: 9
+        },
+        this
+      )
+    ] }, void 0, true, {
+      fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+      lineNumber: 35,
+      columnNumber: 7
+    }, this),
+    /* @__PURE__ */ jsxDEV("div", { className: "mt-4", children: [
+      isLoading && /* @__PURE__ */ jsxDEV("div", { className: "flex items-center gap-3 rounded-lg bg-slate-50 p-4 border border-slate-200/60", children: [
+        /* @__PURE__ */ jsxDEV(Loader2, { className: "h-5 w-5 animate-spin text-slate-500" }, void 0, false, {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+          lineNumber: 64,
+          columnNumber: 13
+        }, this),
+        /* @__PURE__ */ jsxDEV("div", { children: [
+          /* @__PURE__ */ jsxDEV("p", { className: "text-sm font-medium text-slate-700", children: "Connecting to API..." }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+            lineNumber: 66,
+            columnNumber: 15
+          }, this),
+          /* @__PURE__ */ jsxDEV("p", { className: "text-xs text-slate-500", children: "Checking endpoint: /api/health" }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+            lineNumber: 67,
+            columnNumber: 15
+          }, this)
+        ] }, void 0, true, {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+          lineNumber: 65,
+          columnNumber: 13
+        }, this)
+      ] }, void 0, true, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+        lineNumber: 63,
+        columnNumber: 9
+      }, this),
+      isError && /* @__PURE__ */ jsxDEV("div", { className: "flex items-start gap-3 rounded-lg bg-rose-50 p-4 border border-rose-200", children: [
+        /* @__PURE__ */ jsxDEV(AlertCircle, { className: "h-5 w-5 text-rose-600 shrink-0 mt-0.5" }, void 0, false, {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+          lineNumber: 74,
+          columnNumber: 13
+        }, this),
+        /* @__PURE__ */ jsxDEV("div", { children: [
+          /* @__PURE__ */ jsxDEV("div", { className: "flex items-center gap-2", children: [
+            /* @__PURE__ */ jsxDEV("p", { className: "text-sm font-semibold text-rose-900", children: "API Unreachable" }, void 0, false, {
+              fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+              lineNumber: 77,
+              columnNumber: 17
+            }, this),
+            /* @__PURE__ */ jsxDEV("span", { className: "rounded bg-rose-200 px-1.5 py-0.2 text-[10px] font-bold text-rose-800 uppercase", children: "Offline" }, void 0, false, {
+              fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+              lineNumber: 78,
+              columnNumber: 17
+            }, this)
+          ] }, void 0, true, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+            lineNumber: 76,
+            columnNumber: 15
+          }, this),
+          /* @__PURE__ */ jsxDEV("p", { className: "text-xs text-rose-700 mt-1", children: error instanceof Error ? error.message : "Failed to connect to backend server" }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+            lineNumber: 82,
+            columnNumber: 15
+          }, this),
+          /* @__PURE__ */ jsxDEV("p", { className: "text-[11px] text-rose-600 mt-2", children: [
+            "Ensure the Express server is running on",
+            " ",
+            /* @__PURE__ */ jsxDEV("code", { className: "font-mono bg-rose-100 px-1 py-0.5 rounded", children: "http://localhost:5000" }, void 0, false, {
+              fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+              lineNumber: 87,
+              columnNumber: 17
+            }, this),
+            "."
+          ] }, void 0, true, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+            lineNumber: 85,
+            columnNumber: 15
+          }, this)
+        ] }, void 0, true, {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+          lineNumber: 75,
+          columnNumber: 13
+        }, this)
+      ] }, void 0, true, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+        lineNumber: 73,
+        columnNumber: 9
+      }, this),
+      data && /* @__PURE__ */ jsxDEV("div", { className: "flex items-start gap-3 rounded-lg bg-emerald-50 p-4 border border-emerald-200", children: [
+        /* @__PURE__ */ jsxDEV(CheckCircle2, { className: "h-5 w-5 text-emerald-600 shrink-0 mt-0.5" }, void 0, false, {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+          lineNumber: 98,
+          columnNumber: 13
+        }, this),
+        /* @__PURE__ */ jsxDEV("div", { className: "flex-1", children: [
+          /* @__PURE__ */ jsxDEV("div", { className: "flex items-center justify-between", children: [
+            /* @__PURE__ */ jsxDEV("div", { className: "flex items-center gap-2", children: [
+              /* @__PURE__ */ jsxDEV("p", { className: "text-sm font-semibold text-emerald-950", children: "Backend Online" }, void 0, false, {
+                fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+                lineNumber: 102,
+                columnNumber: 19
+              }, this),
+              /* @__PURE__ */ jsxDEV("span", { className: "rounded bg-emerald-200 px-2 py-0.5 text-[10px] font-bold text-emerald-800 uppercase tracking-wide", children: "HTTP 200 OK" }, void 0, false, {
+                fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+                lineNumber: 103,
+                columnNumber: 19
+              }, this)
+            ] }, void 0, true, {
+              fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+              lineNumber: 101,
+              columnNumber: 17
+            }, this),
+            /* @__PURE__ */ jsxDEV("span", { className: "text-[11px] text-emerald-700", children: new Date(data.timestamp).toLocaleTimeString() }, void 0, false, {
+              fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+              lineNumber: 107,
+              columnNumber: 17
+            }, this)
+          ] }, void 0, true, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+            lineNumber: 100,
+            columnNumber: 15
+          }, this),
+          /* @__PURE__ */ jsxDEV("p", { className: "text-xs text-emerald-800 mt-1", children: [
+            "Response: ",
+            /* @__PURE__ */ jsxDEV("span", { className: "font-medium", children: data.message }, void 0, false, {
+              fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+              lineNumber: 112,
+              columnNumber: 27
+            }, this)
+          ] }, void 0, true, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+            lineNumber: 111,
+            columnNumber: 15
+          }, this),
+          /* @__PURE__ */ jsxDEV("div", { className: "mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-emerald-700 font-mono", children: /* @__PURE__ */ jsxDEV("span", { children: [
+            "Timestamp: ",
+            data.timestamp
+          ] }, void 0, true, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+            lineNumber: 115,
+            columnNumber: 17
+          }, this) }, void 0, false, {
+            fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+            lineNumber: 114,
+            columnNumber: 15
+          }, this)
+        ] }, void 0, true, {
+          fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+          lineNumber: 99,
+          columnNumber: 13
+        }, this)
+      ] }, void 0, true, {
+        fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+        lineNumber: 97,
+        columnNumber: 9
+      }, this)
+    ] }, void 0, true, {
+      fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+      lineNumber: 61,
+      columnNumber: 7
+    }, this)
+  ] }, void 0, true, {
+    fileName: "C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx",
+    lineNumber: 34,
+    columnNumber: 5
+  }, this);
+};
+_s(ApiHealthStatus, "Hm05wq2f9WHYP9GfUuFUnaVAw34=", false, function() {
+  return [useQuery];
+});
+_c = ApiHealthStatus;
+var _c;
+$RefreshReg$(_c, "ApiHealthStatus");
+if (import.meta.hot && !inWebWorker) {
+  window.$RefreshReg$ = prevRefreshReg;
+  window.$RefreshSig$ = prevRefreshSig;
+}
+if (import.meta.hot && !inWebWorker) {
+  RefreshRuntime.__hmr_import(import.meta.url).then((currentExports) => {
+    RefreshRuntime.registerExportsForReactRefresh("C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx", currentExports);
+    import.meta.hot.accept((nextExports) => {
+      if (!nextExports) return;
+      const invalidateMessage = RefreshRuntime.validateRefreshBoundaryAndEnqueueUpdate("C:/Users/prajwal/OneDrive/Desktop/3rd sem project/client/src/components/ApiHealthStatus.tsx", currentExports, nextExports);
+      if (invalidateMessage) import.meta.hot.invalidate(invalidateMessage);
+    });
+  });
+}
+
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJtYXBwaW5ncyI6IkFBa0JZOzs7Ozs7Ozs7Ozs7Ozs7OztBQWpCWixTQUFTQSxnQkFBZ0I7QUFDekIsU0FBU0MsaUJBQWlCO0FBQzFCLFNBQVNDLGNBQWNDLGFBQWFDLFNBQVNDLFdBQVdDLGNBQWM7QUFFL0QsYUFBTUMsa0JBQTRCQSxNQUFNO0FBQUFDLEtBQUE7QUFDN0MsUUFBTSxFQUFFQyxNQUFNQyxXQUFXQyxTQUFTQyxPQUFPQyxTQUFTQyxXQUFXLElBQUlkLFNBQVM7QUFBQSxJQUN4RWUsVUFBVSxDQUFDLGdCQUFnQjtBQUFBLElBQzNCQyxTQUFTQSxNQUFNZixVQUFVZ0IsWUFBWTtBQUFBLElBQ3JDQyxPQUFPO0FBQUEsSUFDUEMsaUJBQWlCO0FBQUE7QUFBQSxFQUNuQixDQUFDO0FBRUQsU0FDRSx1QkFBQyxTQUFJLFdBQVUsNkRBQ2I7QUFBQSwyQkFBQyxTQUFJLFdBQVUsb0VBQ2I7QUFBQSw2QkFBQyxTQUFJLFdBQVUsNkJBQ2I7QUFBQSwrQkFBQyxTQUFJLFdBQVUsbUZBQ2IsaUNBQUMsVUFBTyxXQUFVLGFBQWxCO0FBQUE7QUFBQTtBQUFBO0FBQUEsZUFBMkIsS0FEN0I7QUFBQTtBQUFBO0FBQUE7QUFBQSxlQUVBO0FBQUEsUUFDQSx1QkFBQyxTQUNDO0FBQUEsaUNBQUMsUUFBRyxXQUFVLHdDQUF1QywwQ0FBckQ7QUFBQTtBQUFBO0FBQUE7QUFBQSxpQkFBK0U7QUFBQSxVQUMvRSx1QkFBQyxPQUFFLFdBQVUsMEJBQXdCLGlFQUFyQztBQUFBO0FBQUE7QUFBQTtBQUFBLGlCQUVBO0FBQUEsYUFKRjtBQUFBO0FBQUE7QUFBQTtBQUFBLGVBS0E7QUFBQSxXQVRGO0FBQUE7QUFBQTtBQUFBO0FBQUEsYUFVQTtBQUFBLE1BRUE7QUFBQSxRQUFDO0FBQUE7QUFBQSxVQUNDLFNBQVMsTUFBTSxLQUFLTixRQUFRO0FBQUEsVUFDNUIsVUFBVUM7QUFBQUEsVUFDVixXQUFVO0FBQUEsVUFDVixPQUFNO0FBQUEsVUFFTjtBQUFBO0FBQUEsY0FBQztBQUFBO0FBQUEsZ0JBQ0MsV0FBVyxlQUFlQSxhQUFhLGtDQUFrQyxFQUFFO0FBQUE7QUFBQSxjQUQ3RTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUEsWUFDZ0Y7QUFBQSxZQUVoRix1QkFBQyxVQUFLLHlCQUFOO0FBQUE7QUFBQTtBQUFBO0FBQUEsbUJBQWU7QUFBQTtBQUFBO0FBQUEsUUFUakI7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBLE1BVUE7QUFBQSxTQXZCRjtBQUFBO0FBQUE7QUFBQTtBQUFBLFdBd0JBO0FBQUEsSUFFQSx1QkFBQyxTQUFJLFdBQVUsUUFDWko7QUFBQUEsbUJBQ0MsdUJBQUMsU0FBSSxXQUFVLGlGQUNiO0FBQUEsK0JBQUMsV0FBUSxXQUFVLHlDQUFuQjtBQUFBO0FBQUE7QUFBQTtBQUFBLGVBQXdEO0FBQUEsUUFDeEQsdUJBQUMsU0FDQztBQUFBLGlDQUFDLE9BQUUsV0FBVSxzQ0FBcUMsb0NBQWxEO0FBQUE7QUFBQTtBQUFBO0FBQUEsaUJBQXNFO0FBQUEsVUFDdEUsdUJBQUMsT0FBRSxXQUFVLDBCQUF5Qiw4Q0FBdEM7QUFBQTtBQUFBO0FBQUE7QUFBQSxpQkFBb0U7QUFBQSxhQUZ0RTtBQUFBO0FBQUE7QUFBQTtBQUFBLGVBR0E7QUFBQSxXQUxGO0FBQUE7QUFBQTtBQUFBO0FBQUEsYUFNQTtBQUFBLE1BR0RDLFdBQ0MsdUJBQUMsU0FBSSxXQUFVLDJFQUNiO0FBQUEsK0JBQUMsZUFBWSxXQUFVLDJDQUF2QjtBQUFBO0FBQUE7QUFBQTtBQUFBLGVBQThEO0FBQUEsUUFDOUQsdUJBQUMsU0FDQztBQUFBLGlDQUFDLFNBQUksV0FBVSwyQkFDYjtBQUFBLG1DQUFDLE9BQUUsV0FBVSx1Q0FBc0MsK0JBQW5EO0FBQUE7QUFBQTtBQUFBO0FBQUEsbUJBQWtFO0FBQUEsWUFDbEUsdUJBQUMsVUFBSyxXQUFVLG1GQUFpRix1QkFBakc7QUFBQTtBQUFBO0FBQUE7QUFBQSxtQkFFQTtBQUFBLGVBSkY7QUFBQTtBQUFBO0FBQUE7QUFBQSxpQkFLQTtBQUFBLFVBQ0EsdUJBQUMsT0FBRSxXQUFVLDhCQUNWQywyQkFBaUJRLFFBQVFSLE1BQU1TLFVBQVUseUNBRDVDO0FBQUE7QUFBQTtBQUFBO0FBQUEsaUJBRUE7QUFBQSxVQUNBLHVCQUFDLE9BQUUsV0FBVSxrQ0FBZ0M7QUFBQTtBQUFBLFlBQ0g7QUFBQSxZQUN4Qyx1QkFBQyxVQUFLLFdBQVUsNkNBQTJDLHFDQUEzRDtBQUFBO0FBQUE7QUFBQTtBQUFBLG1CQUVBO0FBQUEsWUFBTTtBQUFBLGVBSlI7QUFBQTtBQUFBO0FBQUE7QUFBQSxpQkFNQTtBQUFBLGFBaEJGO0FBQUE7QUFBQTtBQUFBO0FBQUEsZUFpQkE7QUFBQSxXQW5CRjtBQUFBO0FBQUE7QUFBQTtBQUFBLGFBb0JBO0FBQUEsTUFHRFosUUFDQyx1QkFBQyxTQUFJLFdBQVUsaUZBQ2I7QUFBQSwrQkFBQyxnQkFBYSxXQUFVLDhDQUF4QjtBQUFBO0FBQUE7QUFBQTtBQUFBLGVBQWtFO0FBQUEsUUFDbEUsdUJBQUMsU0FBSSxXQUFVLFVBQ2I7QUFBQSxpQ0FBQyxTQUFJLFdBQVUscUNBQ2I7QUFBQSxtQ0FBQyxTQUFJLFdBQVUsMkJBQ2I7QUFBQSxxQ0FBQyxPQUFFLFdBQVUsMENBQXlDLDhCQUF0RDtBQUFBO0FBQUE7QUFBQTtBQUFBLHFCQUFvRTtBQUFBLGNBQ3BFLHVCQUFDLFVBQUssV0FBVSxxR0FBbUcsMkJBQW5IO0FBQUE7QUFBQTtBQUFBO0FBQUEscUJBRUE7QUFBQSxpQkFKRjtBQUFBO0FBQUE7QUFBQTtBQUFBLG1CQUtBO0FBQUEsWUFDQSx1QkFBQyxVQUFLLFdBQVUsZ0NBQ2IsY0FBSWEsS0FBS2IsS0FBS2MsU0FBUyxFQUFFQyxtQkFBbUIsS0FEL0M7QUFBQTtBQUFBO0FBQUE7QUFBQSxtQkFFQTtBQUFBLGVBVEY7QUFBQTtBQUFBO0FBQUE7QUFBQSxpQkFVQTtBQUFBLFVBQ0EsdUJBQUMsT0FBRSxXQUFVLGlDQUErQjtBQUFBO0FBQUEsWUFDaEMsdUJBQUMsVUFBSyxXQUFVLGVBQWVmLGVBQUtZLFdBQXBDO0FBQUE7QUFBQTtBQUFBO0FBQUEsbUJBQTRDO0FBQUEsZUFEeEQ7QUFBQTtBQUFBO0FBQUE7QUFBQSxpQkFFQTtBQUFBLFVBQ0EsdUJBQUMsU0FBSSxXQUFVLDJGQUNiLGlDQUFDLFVBQUs7QUFBQTtBQUFBLFlBQVlaLEtBQUtjO0FBQUFBLGVBQXZCO0FBQUE7QUFBQTtBQUFBO0FBQUEsaUJBQWlDLEtBRG5DO0FBQUE7QUFBQTtBQUFBO0FBQUEsaUJBRUE7QUFBQSxhQWpCRjtBQUFBO0FBQUE7QUFBQTtBQUFBLGVBa0JBO0FBQUEsV0FwQkY7QUFBQTtBQUFBO0FBQUE7QUFBQSxhQXFCQTtBQUFBLFNBekRKO0FBQUE7QUFBQTtBQUFBO0FBQUEsV0EyREE7QUFBQSxPQXRGRjtBQUFBO0FBQUE7QUFBQTtBQUFBLFNBdUZBO0FBRUo7QUFBRWYsR0FsR1dELGlCQUF5QjtBQUFBLFVBQzZCUCxRQUFRO0FBQUE7QUFBQSxLQUQ5RE87QUFBeUIsSUFBQWtCO0FBQUEsYUFBQUEsSUFBQSIsIm5hbWVzIjpbInVzZVF1ZXJ5IiwiYXBpQ2xpZW50IiwiQ2hlY2tDaXJjbGUyIiwiQWxlcnRDaXJjbGUiLCJMb2FkZXIyIiwiUmVmcmVzaEN3IiwiU2VydmVyIiwiQXBpSGVhbHRoU3RhdHVzIiwiX3MiLCJkYXRhIiwiaXNMb2FkaW5nIiwiaXNFcnJvciIsImVycm9yIiwicmVmZXRjaCIsImlzRmV0Y2hpbmciLCJxdWVyeUtleSIsInF1ZXJ5Rm4iLCJjaGVja0hlYWx0aCIsInJldHJ5IiwicmVmZXRjaEludGVydmFsIiwiRXJyb3IiLCJtZXNzYWdlIiwiRGF0ZSIsInRpbWVzdGFtcCIsInRvTG9jYWxlVGltZVN0cmluZyIsIl9jIl0sImlnbm9yZUxpc3QiOltdLCJzb3VyY2VzIjpbIkFwaUhlYWx0aFN0YXR1cy50c3giXSwic291cmNlc0NvbnRlbnQiOlsiaW1wb3J0IFJlYWN0IGZyb20gJ3JlYWN0JztcbmltcG9ydCB7IHVzZVF1ZXJ5IH0gZnJvbSAnQHRhbnN0YWNrL3JlYWN0LXF1ZXJ5JztcbmltcG9ydCB7IGFwaUNsaWVudCB9IGZyb20gJy4uL2xpYi9hcGknO1xuaW1wb3J0IHsgQ2hlY2tDaXJjbGUyLCBBbGVydENpcmNsZSwgTG9hZGVyMiwgUmVmcmVzaEN3LCBTZXJ2ZXIgfSBmcm9tICdsdWNpZGUtcmVhY3QnO1xuXG5leHBvcnQgY29uc3QgQXBpSGVhbHRoU3RhdHVzOiBSZWFjdC5GQyA9ICgpID0+IHtcbiAgY29uc3QgeyBkYXRhLCBpc0xvYWRpbmcsIGlzRXJyb3IsIGVycm9yLCByZWZldGNoLCBpc0ZldGNoaW5nIH0gPSB1c2VRdWVyeSh7XG4gICAgcXVlcnlLZXk6IFsnYmFja2VuZC1oZWFsdGgnXSxcbiAgICBxdWVyeUZuOiAoKSA9PiBhcGlDbGllbnQuY2hlY2tIZWFsdGgoKSxcbiAgICByZXRyeTogMixcbiAgICByZWZldGNoSW50ZXJ2YWw6IDMwMDAwLCAvLyBQZXJpb2RpY2FsbHkgY2hlY2sgZXZlcnkgMzAgc2Vjb25kc1xuICB9KTtcblxuICByZXR1cm4gKFxuICAgIDxkaXYgY2xhc3NOYW1lPVwicm91bmRlZC14bCBib3JkZXIgYm9yZGVyLXNsYXRlLTIwMCBiZy13aGl0ZSBwLTYgc2hhZG93LXNtXCI+XG4gICAgICA8ZGl2IGNsYXNzTmFtZT1cImZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBwYi00IGJvcmRlci1iIGJvcmRlci1zbGF0ZS0xMDBcIj5cbiAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMi41XCI+XG4gICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4IGgtOSB3LTkgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHJvdW5kZWQtbGcgYmctc2xhdGUtMTAwIHRleHQtc2xhdGUtNzAwXCI+XG4gICAgICAgICAgICA8U2VydmVyIGNsYXNzTmFtZT1cImgtNSB3LTVcIiAvPlxuICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgIDxkaXY+XG4gICAgICAgICAgICA8aDMgY2xhc3NOYW1lPVwidGV4dC1zbSBmb250LXNlbWlib2xkIHRleHQtc2xhdGUtOTAwXCI+QmFja2VuZCBBUEkgSGVhbHRoIE1vbml0b3I8L2gzPlxuICAgICAgICAgICAgPHAgY2xhc3NOYW1lPVwidGV4dC14cyB0ZXh0LXNsYXRlLTUwMFwiPlxuICAgICAgICAgICAgICBMaXZlIGNvbm5lY3Rpb24gY2hlY2sgd2l0aCBOb2RlLmpzIEV4cHJlc3Mgc2VydmVyXG4gICAgICAgICAgICA8L3A+XG4gICAgICAgICAgPC9kaXY+XG4gICAgICAgIDwvZGl2PlxuXG4gICAgICAgIDxidXR0b25cbiAgICAgICAgICBvbkNsaWNrPXsoKSA9PiB2b2lkIHJlZmV0Y2goKX1cbiAgICAgICAgICBkaXNhYmxlZD17aXNGZXRjaGluZ31cbiAgICAgICAgICBjbGFzc05hbWU9XCJpbmxpbmUtZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTEuNSByb3VuZGVkLWxnIGJvcmRlciBib3JkZXItc2xhdGUtMjAwIGJnLXdoaXRlIHB4LTMgcHktMS41IHRleHQteHMgZm9udC1tZWRpdW0gdGV4dC1zbGF0ZS03MDAgc2hhZG93LXNtIGhvdmVyOmJnLXNsYXRlLTUwIGRpc2FibGVkOm9wYWNpdHktNTAgdHJhbnNpdGlvblwiXG4gICAgICAgICAgdGl0bGU9XCJSZWZyZXNoIEFQSSBTdGF0dXNcIlxuICAgICAgICA+XG4gICAgICAgICAgPFJlZnJlc2hDd1xuICAgICAgICAgICAgY2xhc3NOYW1lPXtgaC0zLjUgdy0zLjUgJHtpc0ZldGNoaW5nID8gJ2FuaW1hdGUtc3BpbiB0ZXh0LWVtZXJhbGQtNjAwJyA6ICcnfWB9XG4gICAgICAgICAgLz5cbiAgICAgICAgICA8c3Bhbj5DaGVjayBOb3c8L3NwYW4+XG4gICAgICAgIDwvYnV0dG9uPlxuICAgICAgPC9kaXY+XG5cbiAgICAgIDxkaXYgY2xhc3NOYW1lPVwibXQtNFwiPlxuICAgICAgICB7aXNMb2FkaW5nICYmIChcbiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImZsZXggaXRlbXMtY2VudGVyIGdhcC0zIHJvdW5kZWQtbGcgYmctc2xhdGUtNTAgcC00IGJvcmRlciBib3JkZXItc2xhdGUtMjAwLzYwXCI+XG4gICAgICAgICAgICA8TG9hZGVyMiBjbGFzc05hbWU9XCJoLTUgdy01IGFuaW1hdGUtc3BpbiB0ZXh0LXNsYXRlLTUwMFwiIC8+XG4gICAgICAgICAgICA8ZGl2PlxuICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9XCJ0ZXh0LXNtIGZvbnQtbWVkaXVtIHRleHQtc2xhdGUtNzAwXCI+Q29ubmVjdGluZyB0byBBUEkuLi48L3A+XG4gICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInRleHQteHMgdGV4dC1zbGF0ZS01MDBcIj5DaGVja2luZyBlbmRwb2ludDogL2FwaS9oZWFsdGg8L3A+XG4gICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgKX1cblxuICAgICAgICB7aXNFcnJvciAmJiAoXG4gICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4IGl0ZW1zLXN0YXJ0IGdhcC0zIHJvdW5kZWQtbGcgYmctcm9zZS01MCBwLTQgYm9yZGVyIGJvcmRlci1yb3NlLTIwMFwiPlxuICAgICAgICAgICAgPEFsZXJ0Q2lyY2xlIGNsYXNzTmFtZT1cImgtNSB3LTUgdGV4dC1yb3NlLTYwMCBzaHJpbmstMCBtdC0wLjVcIiAvPlxuICAgICAgICAgICAgPGRpdj5cbiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMlwiPlxuICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInRleHQtc20gZm9udC1zZW1pYm9sZCB0ZXh0LXJvc2UtOTAwXCI+QVBJIFVucmVhY2hhYmxlPC9wPlxuICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT1cInJvdW5kZWQgYmctcm9zZS0yMDAgcHgtMS41IHB5LTAuMiB0ZXh0LVsxMHB4XSBmb250LWJvbGQgdGV4dC1yb3NlLTgwMCB1cHBlcmNhc2VcIj5cbiAgICAgICAgICAgICAgICAgIE9mZmxpbmVcbiAgICAgICAgICAgICAgICA8L3NwYW4+XG4gICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9XCJ0ZXh0LXhzIHRleHQtcm9zZS03MDAgbXQtMVwiPlxuICAgICAgICAgICAgICAgIHtlcnJvciBpbnN0YW5jZW9mIEVycm9yID8gZXJyb3IubWVzc2FnZSA6ICdGYWlsZWQgdG8gY29ubmVjdCB0byBiYWNrZW5kIHNlcnZlcid9XG4gICAgICAgICAgICAgIDwvcD5cbiAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPVwidGV4dC1bMTFweF0gdGV4dC1yb3NlLTYwMCBtdC0yXCI+XG4gICAgICAgICAgICAgICAgRW5zdXJlIHRoZSBFeHByZXNzIHNlcnZlciBpcyBydW5uaW5nIG9ueycgJ31cbiAgICAgICAgICAgICAgICA8Y29kZSBjbGFzc05hbWU9XCJmb250LW1vbm8gYmctcm9zZS0xMDAgcHgtMSBweS0wLjUgcm91bmRlZFwiPlxuICAgICAgICAgICAgICAgICAgaHR0cDovL2xvY2FsaG9zdDo1MDAwXG4gICAgICAgICAgICAgICAgPC9jb2RlPlxuICAgICAgICAgICAgICAgIC5cbiAgICAgICAgICAgICAgPC9wPlxuICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgPC9kaXY+XG4gICAgICAgICl9XG5cbiAgICAgICAge2RhdGEgJiYgKFxuICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZmxleCBpdGVtcy1zdGFydCBnYXAtMyByb3VuZGVkLWxnIGJnLWVtZXJhbGQtNTAgcC00IGJvcmRlciBib3JkZXItZW1lcmFsZC0yMDBcIj5cbiAgICAgICAgICAgIDxDaGVja0NpcmNsZTIgY2xhc3NOYW1lPVwiaC01IHctNSB0ZXh0LWVtZXJhbGQtNjAwIHNocmluay0wIG10LTAuNVwiIC8+XG4gICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImZsZXgtMVwiPlxuICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlblwiPlxuICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTJcIj5cbiAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInRleHQtc20gZm9udC1zZW1pYm9sZCB0ZXh0LWVtZXJhbGQtOTUwXCI+QmFja2VuZCBPbmxpbmU8L3A+XG4gICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9XCJyb3VuZGVkIGJnLWVtZXJhbGQtMjAwIHB4LTIgcHktMC41IHRleHQtWzEwcHhdIGZvbnQtYm9sZCB0ZXh0LWVtZXJhbGQtODAwIHVwcGVyY2FzZSB0cmFja2luZy13aWRlXCI+XG4gICAgICAgICAgICAgICAgICAgIEhUVFAgMjAwIE9LXG4gICAgICAgICAgICAgICAgICA8L3NwYW4+XG4gICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPVwidGV4dC1bMTFweF0gdGV4dC1lbWVyYWxkLTcwMFwiPlxuICAgICAgICAgICAgICAgICAge25ldyBEYXRlKGRhdGEudGltZXN0YW1wKS50b0xvY2FsZVRpbWVTdHJpbmcoKX1cbiAgICAgICAgICAgICAgICA8L3NwYW4+XG4gICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9XCJ0ZXh0LXhzIHRleHQtZW1lcmFsZC04MDAgbXQtMVwiPlxuICAgICAgICAgICAgICAgIFJlc3BvbnNlOiA8c3BhbiBjbGFzc05hbWU9XCJmb250LW1lZGl1bVwiPntkYXRhLm1lc3NhZ2V9PC9zcGFuPlxuICAgICAgICAgICAgICA8L3A+XG4gICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwibXQtMiBmbGV4IGZsZXgtd3JhcCBpdGVtcy1jZW50ZXIgZ2FwLXgtNCBnYXAteS0xIHRleHQtWzExcHhdIHRleHQtZW1lcmFsZC03MDAgZm9udC1tb25vXCI+XG4gICAgICAgICAgICAgICAgPHNwYW4+VGltZXN0YW1wOiB7ZGF0YS50aW1lc3RhbXB9PC9zcGFuPlxuICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgIDwvZGl2PlxuICAgICAgICApfVxuICAgICAgPC9kaXY+XG4gICAgPC9kaXY+XG4gICk7XG59O1xuIl0sImZpbGUiOiJDOi9Vc2Vycy9wcmFqd2FsL09uZURyaXZlL0Rlc2t0b3AvM3JkIHNlbSBwcm9qZWN0L2NsaWVudC9zcmMvY29tcG9uZW50cy9BcGlIZWFsdGhTdGF0dXMudHN4In0=

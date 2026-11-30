@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 1024" width="768" height="1024">
+  <defs>
+    <!-- Background Gradient: Soft pale mint to pristine white -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdf4" />
+      <stop offset="35%" stop-color="#f4fbf7" />
+      <stop offset="70%" stop-color="#f9fcfb" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+
+    <!-- Topographic contour gradient -->
+    <linearGradient id="contourGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0d9488" stop-opacity="0.14" />
+    </linearGradient>
+
+    <!-- Center radial vignette to keep text 100% readable -->
+    <radialGradient id="centerFade" cx="50%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.88" />
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.10" />
+    </radialGradient>
+
+    <!-- Bottom section soft blend gradient -->
+    <linearGradient id="bottomFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" stop-opacity="0" />
+      <stop offset="70%" stop-color="#f8fafc" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+
+  <!-- 1. Base Gradient Canvas -->
+  <rect width="768" height="1024" fill="url(#bgGrad)" />
+
+  <!-- 2. Street Grid System -->
+  <g id="street-grid">
+    <line x1="-50" y1="204.8" x2="818" y2="768" stroke="#0f766e" stroke-width="2.5" stroke-opacity="0.10" stroke-dasharray="10 4" />
+    <line x1="652.8" y1="-50" x2="115.19999999999999" y2="1074" stroke="#0f766e" stroke-width="2" stroke-opacity="0.08" />
+    <line x1="-50" y1="563.2" x2="818" y2="358.4" stroke="#0f766e" stroke-width="1.8" stroke-opacity="0.09" />
+    <line x1="0" y1="0" x2="0" y2="1024" stroke="#059669" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="96" y1="0" x2="96" y2="1024" stroke="#059669" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="192" y1="0" x2="192" y2="1024" stroke="#059669" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="288" y1="0" x2="288" y2="1024" stroke="#059669" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="384" y1="0" x2="384" y2="1024" stroke="#059669" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="480" y1="0" x2="480" y2="1024" stroke="#059669" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="576" y1="0" x2="576" y2="1024" stroke="#059669" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="672" y1="0" x2="672" y2="1024" stroke="#059669" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="768" y1="0" x2="768" y2="1024" stroke="#059669" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="0" x2="768" y2="0" stroke="#059669" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="0" y1="85.33333333333333" x2="768" y2="85.33333333333333" stroke="#059669" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="170.66666666666666" x2="768" y2="170.66666666666666" stroke="#059669" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="256" x2="768" y2="256" stroke="#059669" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="0" y1="341.3333333333333" x2="768" y2="341.3333333333333" stroke="#059669" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="426.66666666666663" x2="768" y2="426.66666666666663" stroke="#059669" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="512" x2="768" y2="512" stroke="#059669" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="0" y1="597.3333333333333" x2="768" y2="597.3333333333333" stroke="#059669" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="682.6666666666666" x2="768" y2="682.6666666666666" stroke="#059669" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="768" x2="768" y2="768" stroke="#059669" stroke-width="1" stroke-opacity="0.08" />
+    <line x1="0" y1="853.3333333333333" x2="768" y2="853.3333333333333" stroke="#059669" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="938.6666666666666" x2="768" y2="938.6666666666666" stroke="#059669" stroke-width="1" stroke-opacity="0.04" />
+    <line x1="0" y1="1024" x2="768" y2="1024" stroke="#059669" stroke-width="1" stroke-opacity="0.08" />
+  </g>
+
+  <!-- 3. Roundabout Intersections -->
+  <g id="roundabouts">
+    
+    <circle cx="192" cy="286.72" r="24" fill="none" stroke="#059669" stroke-width="1.8" stroke-opacity="0.12" stroke-dasharray="6 3" />
+    <circle cx="192" cy="286.72" r="10.8" fill="#ecfdf5" fill-opacity="0.25" stroke="#059669" stroke-width="1" stroke-opacity="0.15" />
+    <circle cx="192" cy="286.72" r="3" fill="#10b981" fill-opacity="0.3" />
+  
+
+    <circle cx="599.04" cy="665.6" r="30" fill="none" stroke="#059669" stroke-width="1.8" stroke-opacity="0.12" stroke-dasharray="6 3" />
+    <circle cx="599.04" cy="665.6" r="13.5" fill="#ecfdf5" fill-opacity="0.25" stroke="#059669" stroke-width="1" stroke-opacity="0.15" />
+    <circle cx="599.04" cy="665.6" r="3" fill="#10b981" fill-opacity="0.3" />
+  
+  </g>
+
+  <!-- 4. Topographic Contour Lines -->
+  <g id="contour-lines" fill="none" stroke="url(#contourGrad)" stroke-width="1.3">
+    <path d="M -100 153.6 C 192 51.2, 345.6 286.72, 576 122.88 C 691.2 51.2, 806.4000000000001 184.32, 868 102.4" stroke-dasharray="none" />
+    <path d="M -100 286.72 C 153.60000000000002 184.32, 384 430.08, 537.5999999999999 225.28 C 675.84 143.36, 806.4000000000001 327.68, 868 256" stroke-dasharray="6 4" />
+    <path d="M -100 430.08 C 115.19999999999999 358.4, 307.20000000000005 563.2, 499.20000000000005 389.12 C 652.8 286.72, 768 491.52, 868 409.6" stroke-dasharray="none" />
+    <path d="M -100 614.4 C 230.39999999999998 512, 422.40000000000003 737.28, 614.4000000000001 593.92 C 729.5999999999999 532.48, 806.4000000000001 665.6, 868 593.92" stroke-dasharray="6 4" />
+    <path d="M -100 798.72 C 168.96 696.32, 368.64 901.12, 599.04 757.76 C 706.5600000000001 716.8, 806.4000000000001 839.68, 868 768" stroke-dasharray="none" />
+    <path d="M -100 942.08 C 138.24 860.16, 399.36 1003.52, 629.76 901.12, 868 921.6" stroke-dasharray="6 4" />
+  </g>
+
+  <!-- 5. Architectural House Clusters -->
+  <g id="houses">
+    
+    <g transform="translate(153.60000000000002, 204.8) scale(0.8)">
+      <!-- House base -->
+      <rect x="-12" y="-2" width="24" height="18" rx="2" fill="#ecfdf5" fill-opacity="0.5" stroke="#059669" stroke-width="1.2" stroke-opacity="0.3" />
+      <!-- Roof -->
+      <polygon points="0,-14 -15,-2 15,-2" fill="#a7f3d0" fill-opacity="0.4" stroke="#047857" stroke-width="1.2" stroke-opacity="0.35" />
+      <!-- Door -->
+      <rect x="-3" y="6" width="6" height="10" rx="1" fill="#059669" fill-opacity="0.25" />
+      <!-- Window -->
+      <rect x="-9" y="1" width="4" height="4" fill="#10b981" fill-opacity="0.25" />
+      <rect x="5" y="1" width="4" height="4" fill="#10b981" fill-opacity="0.25" />
+    </g>
+  
+
+    <g transform="translate(583.6800000000001, 256) scale(0.85)">
+      <!-- House base -->
+      <rect x="-12" y="-2" width="24" height="18" rx="2" fill="#ecfdf5" fill-opacity="0.5" stroke="#059669" stroke-width="1.2" stroke-opacity="0.3" />
+      <!-- Roof -->
+      <polygon points="0,-14 -15,-2 15,-2" fill="#a7f3d0" fill-opacity="0.4" stroke="#047857" stroke-width="1.2" stroke-opacity="0.35" />
+      <!-- Door -->
+      <rect x="-3" y="6" width="6" height="10" rx="1" fill="#059669" fill-opacity="0.25" />
+      <!-- Window -->
+      <rect x="-9" y="1" width="4" height="4" fill="#10b981" fill-opacity="0.25" />
+      <rect x="5" y="1" width="4" height="4" fill="#10b981" fill-opacity="0.25" />
+    </g>
+  
+
+    <g transform="translate(138.24, 737.28) scale(0.75)">
+      <!-- House base -->
+      <rect x="-12" y="-2" width="24" height="18" rx="2" fill="#ecfdf5" fill-opacity="0.5" stroke="#059669" stroke-width="1.2" stroke-opacity="0.3" />
+      <!-- Roof -->
+      <polygon points="0,-14 -15,-2 15,-2" fill="#a7f3d0" fill-opacity="0.4" stroke="#047857" stroke-width="1.2" stroke-opacity="0.35" />
+      <!-- Door -->
+      <rect x="-3" y="6" width="6" height="10" rx="1" fill="#059669" fill-opacity="0.25" />
+      <!-- Window -->
+      <rect x="-9" y="1" width="4" height="4" fill="#10b981" fill-opacity="0.25" />
+      <rect x="5" y="1" width="4" height="4" fill="#10b981" fill-opacity="0.25" />
+    </g>
+  
+
+    <g transform="translate(614.4000000000001, 778.24) scale(0.8)">
+      <!-- House base -->
+      <rect x="-12" y="-2" width="24" height="18" rx="2" fill="#ecfdf5" fill-opacity="0.5" stroke="#059669" stroke-width="1.2" stroke-opacity="0.3" />
+      <!-- Roof -->
+      <polygon points="0,-14 -15,-2 15,-2" fill="#a7f3d0" fill-opacity="0.4" stroke="#047857" stroke-width="1.2" stroke-opacity="0.35" />
+      <!-- Door -->
+      <rect x="-3" y="6" width="6" height="10" rx="1" fill="#059669" fill-opacity="0.25" />
+      <!-- Window -->
+      <rect x="-9" y="1" width="4" height="4" fill="#10b981" fill-opacity="0.25" />
+      <rect x="5" y="1" width="4" height="4" fill="#10b981" fill-opacity="0.25" />
+    </g>
+  
+  </g>
+
+  <!-- 6. Scattered Map Pins -->
+  <g id="location-pins">
+    
+    <g transform="translate(115.19999999999999, 122.88) rotate(-5) scale(0.85)">
+      <!-- Soft drop shadow pulse / ring -->
+      <ellipse cx="0" cy="18" rx="10" ry="4" fill="#047857" fill-opacity="0.12" />
+      <circle cx="0" cy="0" r="18" fill="#10b981" fill-opacity="0.08" />
+      <!-- Pin shape: path -->
+      <path d="M 0 -16 C -9 -16 -16 -9 -16 0 C -16 9 -3 18 0 24 C 3 18 16 9 16 0 C 16 -9 9 -16 0 -16 Z" 
+            fill="#059669" fill-opacity="0.32" stroke="#047857" stroke-width="1.2" stroke-opacity="0.45" />
+      <circle cx="0" cy="-2" r="5" fill="#ffffff" fill-opacity="0.85" />
+      <circle cx="0" cy="-2" r="2.5" fill="#059669" fill-opacity="0.5" />
+    </g>
+  
+
+    <g transform="translate(652.8, 163.84) rotate(8) scale(0.9)">
+      <!-- Soft drop shadow pulse / ring -->
+      <ellipse cx="0" cy="18" rx="10" ry="4" fill="#047857" fill-opacity="0.12" />
+      <circle cx="0" cy="0" r="18" fill="#10b981" fill-opacity="0.08" />
+      <!-- Pin shape: path -->
+      <path d="M 0 -16 C -9 -16 -16 -9 -16 0 C -16 9 -3 18 0 24 C 3 18 16 9 16 0 C 16 -9 9 -16 0 -16 Z" 
+            fill="#059669" fill-opacity="0.32" stroke="#047857" stroke-width="1.2" stroke-opacity="0.45" />
+      <circle cx="0" cy="-2" r="5" fill="#ffffff" fill-opacity="0.85" />
+      <circle cx="0" cy="-2" r="2.5" fill="#059669" fill-opacity="0.5" />
+    </g>
+  
+
+    <g transform="translate(92.16, 839.68) rotate(4) scale(0.8)">
+      <!-- Soft drop shadow pulse / ring -->
+      <ellipse cx="0" cy="18" rx="10" ry="4" fill="#047857" fill-opacity="0.12" />
+      <circle cx="0" cy="0" r="18" fill="#10b981" fill-opacity="0.08" />
+      <!-- Pin shape: path -->
+      <path d="M 0 -16 C -9 -16 -16 -9 -16 0 C -16 9 -3 18 0 24 C 3 18 16 9 16 0 C 16 -9 9 -16 0 -16 Z" 
+            fill="#059669" fill-opacity="0.32" stroke="#047857" stroke-width="1.2" stroke-opacity="0.45" />
+      <circle cx="0" cy="-2" r="5" fill="#ffffff" fill-opacity="0.85" />
+      <circle cx="0" cy="-2" r="2.5" fill="#059669" fill-opacity="0.5" />
+    </g>
+  
+
+    <g transform="translate(675.84, 870.4) rotate(-6) scale(0.95)">
+      <!-- Soft drop shadow pulse / ring -->
+      <ellipse cx="0" cy="18" rx="10" ry="4" fill="#047857" fill-opacity="0.12" />
+      <circle cx="0" cy="0" r="18" fill="#10b981" fill-opacity="0.08" />
+      <!-- Pin shape: path -->
+      <path d="M 0 -16 C -9 -16 -16 -9 -16 0 C -16 9 -3 18 0 24 C 3 18 16 9 16 0 C 16 -9 9 -16 0 -16 Z" 
+            fill="#059669" fill-opacity="0.32" stroke="#047857" stroke-width="1.2" stroke-opacity="0.45" />
+      <circle cx="0" cy="-2" r="5" fill="#ffffff" fill-opacity="0.85" />
+      <circle cx="0" cy="-2" r="2.5" fill="#059669" fill-opacity="0.5" />
+    </g>
+  
+
+    <g transform="translate(168.96, 962.56) rotate(3) scale(0.75)">
+      <!-- Soft drop shadow pulse / ring -->
+      <ellipse cx="0" cy="18" rx="10" ry="4" fill="#047857" fill-opacity="0.12" />
+      <circle cx="0" cy="0" r="18" fill="#10b981" fill-opacity="0.08" />
+      <!-- Pin shape: path -->
+      <path d="M 0 -16 C -9 -16 -16 -9 -16 0 C -16 9 -3 18 0 24 C 3 18 16 9 16 0 C 16 -9 9 -16 0 -16 Z" 
+            fill="#059669" fill-opacity="0.32" stroke="#047857" stroke-width="1.2" stroke-opacity="0.45" />
+      <circle cx="0" cy="-2" r="5" fill="#ffffff" fill-opacity="0.85" />
+      <circle cx="0" cy="-2" r="2.5" fill="#059669" fill-opacity="0.5" />
+    </g>
+  
+  </g>
+
+  <!-- 7. Center Soft-Focus Radial Overlay for WCAG Contrast -->
+  <rect width="768" height="1024" fill="url(#centerFade)" pointer-events="none" />
+
+  <!-- 8. Bottom Smooth Blend into Next Section -->
+  <rect y="768" width="768" height="256" fill="url(#bottomFade)" pointer-events="none" />
+</svg>
